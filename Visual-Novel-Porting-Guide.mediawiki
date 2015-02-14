@@ -1,4 +1,4 @@
-Porting Visual Novels to VNDS
+Porting Visual Novels to VNDS. Guide from [Digital Haze Wiki](https://archive.today/d5P73) tutorials.
 
 - [[User:CXBlackCatXD|CXBlackCatXD]]
 
