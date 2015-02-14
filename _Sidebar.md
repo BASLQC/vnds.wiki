@@ -27,6 +27,10 @@
 * [Umineko](https://drive.google.com/folderview?docId=0B2ifkuwdJmWPUWFZOHRPZHR4Rkk&ddrp=1&id=0B2ifkuwdJmWPOVFoclJrbWZ6aWs&tid=0B2ifkuwdJmWPbEJxbVQtazdLUWs)
 * [Wanko to Kurasou](https://drive.google.com/folderview?docId=0B2ifkuwdJmWPUWFZOHRPZHR4Rkk&ddrp=1&id=0B2ifkuwdJmWPSkMyY1BieXgzeWs&tid=0B2ifkuwdJmWPbEJxbVQtazdLUWs)
 
+### Games (Converter Packs)
+
+* [Weeaboo.nl - Converter Packs](http://weeaboo.nl/download/)
+
 ### Games (DS Res)
 
 * 
