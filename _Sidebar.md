@@ -7,7 +7,7 @@
 * [[Introduction]]
 * [[Platforms]]
 
-### Games
+### Games (Hi-res Packs)
 
 * [Ballad of an Evening Butterfly](https://drive.google.com/folderview?docId=0B2ifkuwdJmWPUWFZOHRPZHR4Rkk&ddrp=1&id=0B2ifkuwdJmWPUXhLTGNuenJpM1U&tid=0B2ifkuwdJmWPbEJxbVQtazdLUWs)
 * [CrossChannel](https://drive.google.com/folderview?docId=0B2ifkuwdJmWPUWFZOHRPZHR4Rkk&ddrp=1&id=0B2ifkuwdJmWPWWR0NzNicGtkSlE&tid=0B2ifkuwdJmWPbEJxbVQtazdLUWs)
@@ -16,6 +16,7 @@
 * [Higurashi](https://drive.google.com/folderview?docId=0B2ifkuwdJmWPUWFZOHRPZHR4Rkk&ddrp=1&id=0B2ifkuwdJmWPWGxQMTBMMXBrUjQ&tid=0B2ifkuwdJmWPbEJxbVQtazdLUWs)
 * [Kagetsu Tohya](https://drive.google.com/folderview?docId=0B2ifkuwdJmWPUWFZOHRPZHR4Rkk&ddrp=1&id=0B2ifkuwdJmWPV1M4MXdlOUhOVUE&tid=0B2ifkuwdJmWPbEJxbVQtazdLUWs)
 * [KiraKira](https://drive.google.com/folderview?docId=0B2ifkuwdJmWPUWFZOHRPZHR4Rkk&ddrp=1&id=0B2ifkuwdJmWPSXhkX2R1UU54aGM&tid=0B2ifkuwdJmWPbEJxbVQtazdLUWs)
+* [Kira - Snow Drop](https://drive.google.com/folderview?id=0B7WYx7u6HJh_RE9oa0hCWlBleTg&usp=sharing)
 * [Narcissu 2](https://drive.google.com/folderview?docId=0B2ifkuwdJmWPUWFZOHRPZHR4Rkk&ddrp=1&id=0B2ifkuwdJmWPUWFZOHRPZHR4Rkk&tid=0B2ifkuwdJmWPbEJxbVQtazdLUWs)
 * [Niji no Katana Ni](https://drive.google.com/folderview?docId=0B2ifkuwdJmWPUWFZOHRPZHR4Rkk&ddrp=1&id=0B2ifkuwdJmWPVi1VOXp2Q2NlQlU&tid=0B2ifkuwdJmWPbEJxbVQtazdLUWs)
 * [[Planetarian]]
@@ -25,6 +26,10 @@
 * [Tsukihime](https://drive.google.com/folderview?docId=0B2ifkuwdJmWPUWFZOHRPZHR4Rkk&ddrp=1&id=0B2ifkuwdJmWPbkRyOW1wMzdUaGs&tid=0B2ifkuwdJmWPbEJxbVQtazdLUWs)
 * [Umineko](https://drive.google.com/folderview?docId=0B2ifkuwdJmWPUWFZOHRPZHR4Rkk&ddrp=1&id=0B2ifkuwdJmWPOVFoclJrbWZ6aWs&tid=0B2ifkuwdJmWPbEJxbVQtazdLUWs)
 * [Wanko to Kurasou](https://drive.google.com/folderview?docId=0B2ifkuwdJmWPUWFZOHRPZHR4Rkk&ddrp=1&id=0B2ifkuwdJmWPSkMyY1BieXgzeWs&tid=0B2ifkuwdJmWPbEJxbVQtazdLUWs)
+
+### Games (DS Res)
+
+* 
 
 ### In Progress
 
