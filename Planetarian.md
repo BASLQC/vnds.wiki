@@ -1,8 +1,38 @@
-# Planetarian
+**Planetarian** is a G-rated, "kinetic novel" that tells the story of a young man on the run, salvaging parts from a postapocalyptic world. He meets a robot in the guise of a young girl working in the ruins of a planetarium, dutifully unaware of current events and attempting to help the few "customers" she comes across.
 
-Planetarian is a G-rated, "kinetic novel" that tells the story of a young man on the run, salvaging parts from a postapocalyptic world. He meets a robot in the guise of a young girl working in the ruins of a planetarium, dutifully unaware of current events and attempting to help the few "customers" she comes across.
+Finally, Key has heeded our calls, and [Planetarian is now available on Steam for $10.](http://store.steampowered.com/app/316720/) Go grab it there, no more messing with encodings, no more crufty code to wrestle with. <s>Since the game is not available in the international market in any shape or form, and only has a fan translation, we will have to resort to other methods.</s>
 
-Since the game is not available in the international market in any shape or form, and only has a fan translation, we will have to resort to other methods.
+## VNDS (Android and Nintendo DS)
+
+* [VNDS site](http://digital-haze.net/projects/vnds.html)
+* [VNDSX and Android](http://weeaboo.nl/projects/)
+
+This is a very simple Visual Novel script system originally built for NDS, also ported to Android. It provides a better, simpler, and longer lasting framework for visual novels. It's designed for simple novels; for bigger ones you'll need RenPy.
+
+### Using VNDS Android
+
+Download it from the Play Store. Note that the lite version cannot save.
+
+* [Free](http://play.google.com/store/apps/details?id=nl.weeaboo.android.vnds.free)
+* [Paid](http://play.google.com/store/apps/details?id=nl.weeaboo.android.vnds)
+
+Copy folder of VNDS game to /vnds/novels/ on the SD card. There really isn’t much more to it.
+
+Final path to VN’s info.txt should look something like this: /vnds/novels/narcissu/info.txt
+
+### NoobieYao
+
+NoobieYao from the Kareha thread has made an updated version on 2012-10-28. He said that it is tested and it works, but to what extent, no one (else) knows. Perhaps it works all the way to the end...
+
+* [Planetarian VNDS by NoobieYao v0.1](http://www.mediafire.com/download.php?8z9cqhyda2neoa7)
+* [Sound+music file](http://www.mediafire.com/download.php?3b4c1ab2ivc9u3d)
+
+## Sources
+
+* [Eroge Download (this game is NOT an eroge, though) - Planetarian](http://erogedownload.com/downloads/planetarian/)
+* [Insani.org - Planetarian English Patch](http://planetarian.insani.org)
+* [Digital-Haze - VNDS Planetarian](http://www.digital-haze.net/vndswiki/index.php?title=Planetarian)
+* [VNDS Planetarian Dev Thread](https://web.archive.org/web/20131120021835/http://digital-haze.net/ch/vnds/kareha.pl/1240190127/)
 
 ## PC Retail Package
 
@@ -85,38 +115,6 @@ Save the text file, exit the editor, and then type in locale-gen in the terminal
 Try using the "LC_ALL=ja_JP wine" method. It should work this time. If it still doesn't work, you may not have the fonts that Wine needs to correctly display the Japanese characters.
 
 Please note that this HOWTO is designed for Ubuntu, Ubuntu-based distributions, and Arch Linux. Other distribution may have slightly different methods. 
-
-## VNDS (Android and Nintendo DS)
-
-* [VNDS site](http://digital-haze.net/projects/vnds.html)
-* [VNDSX and Android](http://weeaboo.nl/projects/)
-
-This is a very simple Visual Novel script system originally built for NDS, also ported to Android. It provides a better, simpler, and longer lasting framework for visual novels. It's designed for simple novels; for bigger ones you'll need RenPy.
-
-### Using VNDS Android
-
-Download it from the Play Store. Note that the lite version cannot save.
-
-* [Free](http://play.google.com/store/apps/details?id=nl.weeaboo.android.vnds.free)
-* [Paid](http://play.google.com/store/apps/details?id=nl.weeaboo.android.vnds)
-
-Copy folder of VNDS game to /vnds/novels/ on the SD card. There really isn’t much more to it.
-
-Final path to VN’s info.txt should look something like this: /vnds/novels/narcissu/info.txt
-
-### NoobieYao
-
-NoobieYao from the Kareha thread has made an updated version on 2012-10-28. He said that it is tested and it works, but to what extent, no one (else) knows. Perhaps it works all the way to the end...
-
-* [Planetarian VNDS by NoobieYao v0.1](http://www.mediafire.com/download.php?8z9cqhyda2neoa7)
-* [Sound+music file](http://www.mediafire.com/download.php?3b4c1ab2ivc9u3d)
-
-## Sources
-
-* [Eroge Download (this game is NOT an eroge, though) - Planetarian](http://erogedownload.com/downloads/planetarian/)
-* [Insani.org - Planetarian English Patch](http://planetarian.insani.org)
-* [Digital-Haze - VNDS Planetarian](http://www.digital-haze.net/vndswiki/index.php?title=Planetarian)
-* [VNDS Planetarian Dev Thread](http://www.digital-haze.net/ch/vnds/kareha.pl/1240190127)
 
 ### Files
 
