@@ -18,6 +18,7 @@
 * [KiraKira](https://drive.google.com/folderview?docId=0B2ifkuwdJmWPUWFZOHRPZHR4Rkk&ddrp=1&id=0B2ifkuwdJmWPSXhkX2R1UU54aGM&tid=0B2ifkuwdJmWPbEJxbVQtazdLUWs)
 * [Narcissu 2](https://drive.google.com/folderview?docId=0B2ifkuwdJmWPUWFZOHRPZHR4Rkk&ddrp=1&id=0B2ifkuwdJmWPUWFZOHRPZHR4Rkk&tid=0B2ifkuwdJmWPbEJxbVQtazdLUWs)
 * [Niji no Katana Ni](https://drive.google.com/folderview?docId=0B2ifkuwdJmWPUWFZOHRPZHR4Rkk&ddrp=1&id=0B2ifkuwdJmWPVi1VOXp2Q2NlQlU&tid=0B2ifkuwdJmWPbEJxbVQtazdLUWs)
+* [[Planetarian]]
 * [Red Shift](https://drive.google.com/folderview?docId=0B2ifkuwdJmWPUWFZOHRPZHR4Rkk&ddrp=1&id=0B2ifkuwdJmWPWmFaSHlhRXB0ZVk&tid=0B2ifkuwdJmWPbEJxbVQtazdLUWs)
 * [Saya no Uta](https://drive.google.com/folderview?docId=0B2ifkuwdJmWPUWFZOHRPZHR4Rkk&ddrp=1&id=0B2ifkuwdJmWPYUFfMGoyRllfMUU&tid=0B2ifkuwdJmWPbEJxbVQtazdLUWs)
 * [True Rememberance](https://drive.google.com/folderview?docId=0B2ifkuwdJmWPUWFZOHRPZHR4Rkk&ddrp=1&id=0B2ifkuwdJmWPMWdRUk5mU21odHM&tid=0B2ifkuwdJmWPbEJxbVQtazdLUWs)
