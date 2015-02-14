@@ -7,3 +7,4 @@ After the collapse of the [Digital-Haze Wiki](http://digital-haze.net/vndswiki/i
 * [Digital-Haze - VNDS Wiki](http://digital-haze.net/vndswiki/index.php?title=Main_Page)
 * [Digital-Haze - VNDS Kareha Textboard]()
 * [Google Drive - All VNDS Games](https://drive.google.com/folderview?docId=0B2ifkuwdJmWPUWFZOHRPZHR4Rkk&ddrp=1&id=0B2ifkuwdJmWPbEJxbVQtazdLUWs#)
+* [Weeaboo.nl - VNDS Android Developer](http://weeaboo.nl/category/vnds/)
