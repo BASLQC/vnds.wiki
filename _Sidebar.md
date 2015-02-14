@@ -31,4 +31,5 @@
 
 ### Developer Notes
 
+* [[Visual Novel Porting Guide]]
 * [[VNDS Scripting Language]]
