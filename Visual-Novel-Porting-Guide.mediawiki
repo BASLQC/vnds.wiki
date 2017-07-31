@@ -88,8 +88,8 @@ In addition to these folders, the following 4 files should be placed in the root
 |colspan=4| Displays text to the lower screen.
 |-
 | choice
-| choice |option1|option2|etc...
-| choice |Yes|No|$variable
+| choice &#124;option1&#124;option2&#124;etc...
+| choice &#124;Yes&#124;No&#124;$variable
 | When a choice is clicked, the variable "selected" is set to the value of what was selected, starting at 1.<br/>Variables can be shown by adding $ before the variable name<br/>Use "if selected == 1", etc. to branch off what was selected.
 |-
 |colspan=4| Displays choices on the lower screen.
