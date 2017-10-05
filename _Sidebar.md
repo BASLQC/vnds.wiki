@@ -2,10 +2,11 @@
 
 [**Bibliotheca Anonoma**](https://github.com/bibanon/bibanon/wiki) [Software Liquidation Commission](https://github.com/baslqc/)
 
-## VNDS Wiki
+## [VNDS Wiki](https://github.com/BASLQC/vnds/wiki)
 
 * [[Introduction]]
 * [[Platforms]]
+* [[VNDS Nintendo DS]]
 
 ### Games (Hi-res Packs)
 
