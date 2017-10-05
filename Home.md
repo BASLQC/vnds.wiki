@@ -21,7 +21,11 @@ Copy folder of VNDS game to /vnds/novels/ on the SD card. There really isn’t m
 
 Final path to VN’s info.txt should look something like this: /vnds/novels/narcissu/info.txt
 
-### Digital Haze Wiki (Lost)
+### Using VNDS for Nintendo DS
+
+
+
+## Digital Haze Wiki (Lost)
 
 After the collapse of the [Digital-Haze Wiki](http://digital-haze.net/vndswiki/index.php?title=Main_Page), The Bibliotheca Anonoma Software Liquidation Commission is attempting to recover all files, forum posts, and source code, to make sure that VNDS can be used and maintained by future generations.
 
