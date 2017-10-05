@@ -43,3 +43,11 @@ After the collapse of the [Digital-Haze Wiki](http://digital-haze.net/vndswiki/i
 * [Digital-Haze - Completed VNDS Games](https://web.archive.org/web/20150414031453/http://digital-haze.net/vndswiki/index.php?title=Category:Complete)
 * [Digital-Haze - Android Optimized VNDS Games](https://web.archive.org/web/20141008161724/http://digital-haze.net:80/vndswiki/index.php?title=Category:Android)
 * [Digital-Haze - Incomplete VNDS Games](https://web.archive.org/web/20150115033322/http://www.digital-haze.net:80/vndswiki/index.php?title=Category:Projects)
+* [Digital-Haze - Old Completed Games List, 2012](https://web.archive.org/web/20141002214135/http://digital-haze.net:80/vndswiki/index.php?title=Planetarian)
+
+<!-- Old stuff that is not of any interest
+--- 
+
+* [Digital-Haze - Incomplete G Senjou No Maou VNDS Port, with dead download link](http://digital-haze.net:80/vndswiki/index.php?title=G_Senjou_No_Maou)
+* [Digital-haze - List of all pages, most of which are lost](https://archive.is/LvgZQ)
+-->
