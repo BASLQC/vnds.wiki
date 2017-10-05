@@ -4,8 +4,7 @@
 
 ## [VNDS Wiki](https://github.com/BASLQC/vnds/wiki)
 
-* [[Introduction]]
-* [[Platforms]]
+* [VNDS Android](http://weeaboo.nl/2012/11/android-vnds-interpreter-v1-6-0/)
 * [[VNDS Nintendo DS]]
 
 ### Games (Hi-res Packs)
