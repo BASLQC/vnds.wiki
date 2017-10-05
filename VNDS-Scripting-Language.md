@@ -1,4 +1,4 @@
-VNDS .scr file format:
+VNDS .scr file format (source: [Digital-Haze](https://web.archive.org/web/20140221102525/http://digital-haze.net:80/files/vnds/script_format.txt)):
 
 for any clarification on the usage of these, look at a .scr from another VN
 
