@@ -27,7 +27,7 @@ Final path to VN’s info.txt should look something like this: /vnds/novels/narc
 
 After the collapse of the [Digital-Haze Wiki](http://digital-haze.net/vndswiki/index.php?title=Main_Page), The Bibliotheca Anonoma Software Liquidation Commission is attempting to recover all files, forum posts, and source code, to make sure that VNDS can be used and maintained by future generations.
 
-* [VNDS Wiki](http://digital-haze.net/projects/vnds.html)
+* [VNDS Wiki](https://web.archive.org/web/20140218222855/digital-haze.net/projects/vnds.html)
 * [VNDSX and Android](http://weeaboo.nl/projects/)
 
 ## Sources
