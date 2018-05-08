@@ -175,11 +175,11 @@ In addition to these folders, the following 4 files should be placed in the root
 === Colored Text ===
 Colored text may look hard to implement easily into a script, but there is a simple way to implement colors by setting some global variables for the colors you want to use.
 
-Simple implementation:
- gsetvar ccred = "\x1b[31;1m"
- gsetvar ccblue = "\x1b[34;1m"
- gsetvar cclose = "\x1b[0m"
- text This text is $ccred red $cclose and this is $ccblue blue
+Simple implementation:<br />
+gsetvar ccred = "\x1b[31;1m"<br />
+gsetvar ccblue = "\x1b[34;1m"<br />
+gsetvar cclose = "\x1b[0m"<br />
+text This text is $ccred red $cclose and this is $ccblue blue<br />
 
 == Images ==
 The images are required to be one of two formats; .jpg and .png, though generally .png is for the characters due to alpha transparency. Alpha transparency is supported for the character sprites. To avoid colour banding, decrease the colour depth of the images to 5bits/pixel and use dithering (png doesn't support 5bits/pixel, so store them in 8bits/pixel instead). If you are having strange image size problems, check the img.ini to make sure that it has the correct resolution.
