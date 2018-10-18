@@ -14,8 +14,12 @@ VNDS currently supports the usage of the formats: .png, .jpg, .ogg, .mp3, .wav, 
 
 Download it from the Play Store. Note that the lite version cannot save.
 
+NOTE: Play Store versions unavailable, unknown when or if they will return. Backup available here: https://drive.google.com/open?id=1ss12n8NBUJIn63QsrNSOUVh7BNtZXLHD
+
 * [Free](http://play.google.com/store/apps/details?id=nl.weeaboo.android.vnds.free)
 * [Paid](http://play.google.com/store/apps/details?id=nl.weeaboo.android.vnds)
+
+
 
 Copy folder of VNDS game to /vnds/novels/ on the SD card. There really isn’t much more to it.
 
