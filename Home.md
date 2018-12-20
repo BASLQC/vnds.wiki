@@ -1,6 +1,6 @@
 **VNDS** (Visual Novel DS) is a very simple Visual Novel script system originally built for NDS, also ported to Android, PSP, and even Javascript. It provides a better, simpler, and longer lasting framework standard for playing visual novels. It's designed for simple novels with decision trees though; for bigger ones or more advanced plot structures, you'll need RenPy.
 
-Originally developed by Jake using C++,VNDS had since been forked to both VNDSx (DS) and VNDS Interpreter (Android) by anoNL. The most recent versions of VNDS are VNDSx 1.4.9 (DS) and VNDS Interpreter 1.5.7 (Android). anoNL is now the sole developer maintaining and fixing any issues with VNDS.
+Originally developed by Jake using C++,VNDS had since been forked to both VNDSx (DS) and VNDS Interpreter (Android) by anoNL. The most recent versions of VNDS are VNDSx 1.4.9 (DS) and VNDS Interpreter 1.6.7 (Android). anoNL is now the sole developer maintaining and fixing any issues with VNDS.
 
 ## Using VNDS
 
