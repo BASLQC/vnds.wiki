@@ -36,12 +36,13 @@ After the collapse of the [Digital-Haze Wiki](http://digital-haze.net/vndswiki/i
 
 ## Sources
 
+* [Digital-Haze - How to Port a Visual Novel to VNDS](https://web.archive.org/web/20141008165108/http://digital-haze.net:80/vndswiki/index.php?title=Category:Tutorials)
 * [Digital-Haze - VNDS, for Nintendo DS](https://web.archive.org/web/20140218222855/digital-haze.net/projects/vnds.html)
 * [Digital-Haze - VNDS Wiki](https://web.archive.org/web/20141008082004/http://digital-haze.net:80/vndswiki/index.php?title=Main_Pagee)
 * [Digital-Haze - VNDS Kareha Textboard](https://web.archive.org/web/20101123054452/http://www.digital-haze.net:80/ch/vnds/index.html)
-* [Google Drive - All VNDS Games](https://drive.google.com/folderview?docId=0B2ifkuwdJmWPUWFZOHRPZHR4Rkk&ddrp=1&id=0B2ifkuwdJmWPbEJxbVQtazdLUWs#)
+* [Google Drive - Some VNDS Games](https://drive.google.com/folderview?docId=0B2ifkuwdJmWPUWFZOHRPZHR4Rkk&ddrp=1&id=0B2ifkuwdJmWPbEJxbVQtazdLUWs#)
+* [Mega - All VNDS Games](https://mega.nz/folder/sl4ygIpK#sVHBXVCumZUn_wge8Kqx0A)
 * [Weeaboo.nl - VNDS Android Developer](http://weeaboo.nl/category/vnds/)
-* [Digital-Haze - How to Port a Visual Novel to VNDS](https://web.archive.org/web/20141008165108/http://digital-haze.net:80/vndswiki/index.php?title=Category:Tutorials)
 
 ---
 
