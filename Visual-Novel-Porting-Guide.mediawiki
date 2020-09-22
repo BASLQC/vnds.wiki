@@ -268,12 +268,12 @@ Make sure you have fun as well.
 | Unknown
 |-
 | VNDS
-| [http://digital-haze.net/projects/vnds.html Digital-Haze VNDS]
+| [https://web.archive.org/web/20140218222855/http://digital-haze.net/projects/vnds.html Digital-Haze VNDS]
 | The main website of VNDS.
 | Windows/Linux/Mac/Nintendo DS
 |-
 | VNDS Reference Sheet
-| [http://digital-haze.net/files/vnds/script_format.txt VNDS Script Format]
+| [https://web.archive.org/web/20140221102525/http://digital-haze.net/files/vnds/script_format.txt VNDS Script Format]
 | The script format documentation.
 | All
 |-
