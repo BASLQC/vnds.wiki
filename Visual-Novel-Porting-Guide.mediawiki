@@ -253,12 +253,12 @@ Make sure you have fun as well.
 | Windows
 |-
 | aac Encoder
-| [http://digital-haze.net/ch/vnds/#18 VNDSaacEncoder]
+| [https://web.archive.org/web/20100726014801/http://digital-haze.net/ch/vnds/#18 VNDSaacEncoder]
 | A program by ShinseiTom used to add extra silence to the end of the sound files so they aren't clipped by VNDS. It requires faac.exe, ffmpeg.exe, and audacity to work.
 | Windows
 |-
 | VNDS Tools
-| [http://digital-haze.net/files/vnds/vnds/vnds-tools.tar.gz VNDS Tools]
+| [https://web.archive.org/web/20110719213638/http://digital-haze.net/files/vnds/vnds/vnds-tools.tar.gz VNDS Tools]
 | It's the standard package that comes with VNDS and has limited file support, but it is really user friendly and does the job.
 | Windows/Linux/Mac
 |-
