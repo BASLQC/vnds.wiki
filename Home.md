@@ -13,11 +13,11 @@ VNDS currently supports the usage of the formats: .png, .jpg, .ogg, .mp3, .wav, 
 ### Using VNDS Android
 
 NOTE: Play Store versions unavailable, unknown when or if they will return. Backup available here: https://drive.google.com/open?id=1ss12n8NBUJIn63QsrNSOUVh7BNtZXLHD
+Play Store version below is an entirely separate interpreter made independently by somebody else to replace the old one.
 
 Download it from the Play Store. Note that the lite version cannot save.
 
-* [Free](http://play.google.com/store/apps/details?id=nl.weeaboo.android.vnds.free)
-* [Paid](http://play.google.com/store/apps/details?id=nl.weeaboo.android.vnds)
+* [Free With in-App Purchase for Saving](https://play.google.com/store/apps/details?id=moskvil.johannes.visualnovelinterpreter)
 
 
 
