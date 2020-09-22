@@ -4,8 +4,8 @@
 
 ### The application
 
-* Download the latest build of vnds (currently: 1.5.3) 
-    from http://digital-haze.net/vnds.php.
+* Download the latest build of vnds (currently: 1.4.9) 
+    from https://web.archive.org/web/20140218222855/digital-haze.net/projects/vnds.html.
 * Extract the .tar.gz onto the root of your NDS homebrew 
     device so the path is /vnds/.
 
