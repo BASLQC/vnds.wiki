@@ -1,4 +1,4 @@
-**VNDS** (Visual Novel DS) is a very simple Visual Novel script system originally built for NDS, also ported to Android, PSP, and even Javascript. It provides a better, simpler, and longer lasting framework standard for playing visual novels. It's designed for simple novels with decision trees though; for bigger ones or more advanced plot structures, you'll need RenPy.
+**VNDS** (Visual Novel DS) is a very simple Visual Novel script system originally built for NDS, but also ported to 3DS, Android, Linux, MacOS, PSP, Switch, Vita, Windows and even Javascript. It provides a better, simpler, and longer lasting framework standard for playing visual novels. It's designed for simple novels with decision trees though; for bigger ones or more advanced plot structures, you'll need RenPy.
 
 Originally developed by Jake using C++,VNDS had since been forked to both VNDSx (DS) and VNDS Interpreter (Android) by anoNL. The most recent versions of VNDS are VNDSx 1.4.9 (DS) and VNDS Interpreter 1.6.7 (Android). anoNL is now the sole developer maintaining and fixing any issues with VNDS.
 
@@ -12,10 +12,9 @@ VNDS currently supports the usage of the formats: .png, .jpg, .ogg, .mp3, .wav, 
 
 ### Using VNDS Android
 
-NOTE: Play Store versions unavailable, unknown when or if they will return. Backup available here: https://drive.google.com/open?id=1ss12n8NBUJIn63QsrNSOUVh7BNtZXLHD
-Play Store version below is an entirely separate interpreter made independently by somebody else to replace the old one.
+NOTE: Play Store versions of AnoNL's VNDS Interpreter unavailable, unknown when or if they will return. Backup available here: https://drive.google.com/open?id=1ss12n8NBUJIn63QsrNSOUVh7BNtZXLHD
 
-Download it from the Play Store. Note that the lite version cannot save.
+Play Store version below is an entirely separate interpreter made independently by Synthicify to replace the original one.
 
 * [Free With in-App Purchase for Saving](https://play.google.com/store/apps/details?id=moskvil.johannes.visualnovelinterpreter)
 
