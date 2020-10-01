@@ -21,6 +21,7 @@
 * [Hanabira 4 - Sara x Kaede](https://mega.nz/file/o9QghSRZ#B-9UyGxtSbcuo-xcwTy5sAoOZ_ZP7SdbEOJ-tlvV64M)
 * [Higurashi no Naku Koro ni](https://mega.nz/file/N8xmWT7Y#bE7vrXeterGerJKImmZCAfxT2PHh6Dd30qMq9bQA7ig)
 * [Higurashi no Naku Koro ni Kai](https://mega.nz/file/15xgADZL#LLZgneDaMI4gVj8-L9cXYJ7K5c2GzaTz7rMKYcp-dX8)
+* [Kagetsu Toyah](https://mega.nz/file/IhggRKTI#W6iSQmEYqnxydRQqlX1WDCDlcvv1VGos8qKhnlh28gc)
 * [Kanon](https://mega.nz/file/RkAEjYTC#8vD8fBjKvRJCUX8PjjG0dJSVkZK8jFTIQNX5A69IL80)
 * [Katawa Shoujo (1-й акт) (Russian)](https://mega.nz/file/1wogGITR#AMIn8l3R4S2EVPw6HHUn5KeKJHJJ-FcsFtXMXOd3h1c)
 * [Kira Kira](https://mega.nz/file/MtwABB4C#A0KGU62TKei7cIs6XpOP2SHkhLYbnMWtayPsqrU8vow)
@@ -32,6 +33,8 @@
 * [[Planetarian]]
 * [Red Shift](https://mega.nz/file/U4BiDSoD#MCLc6C48geVAWYLFGSLWSwyyUO_ibXY7TtuSnuH6xg8)
 * [Saya's song](https://mega.nz/file/UtRESKzZ#ovOL1uIuxSEFZmpG5tl-U67Iri-ABXrV7-DL1dBYYQQ)
+* [Sekien no Inganock](https://mega.nz/file/x94AwKrZ#s4C_mPJXhVtZiXzSLe-mRaas4TNI-9GiRim65VMNUDk)
+* [Shikkoku no Sharnoth](https://mega.nz/file/41h2hYzB#jY-lp1t8B5hH94BoqBUoZ7egTX--kExFKOoqUZp6zt0)
 * [Sono Hanabira ni Kuchiduke wo](https://mega.nz/file/JwAmAQSA#4WAJPN01t9vw8PP5PDehedBETMn4xNFKXIIXoJkNCiY)
 * [Sono Hanabira ni Kuchiduke wo - My Dear Prince](https://mega.nz/file/t0Z0BSiR#LgAIJO1Re7qwIeO9eLnq8Wtum-g56GGn2tlRNJIKSoE)
 * [Sono Hanabira ni Kuchizuke wo - Sweet Enchanting Kisses](https://mega.nz/file/wkJC0KTJ#6hASLHHa08QVFjjyWUOw0kPPg8PKmCpo68XtO8EwLns)
@@ -46,7 +49,7 @@
 * [Umineko no Naku Koro ni](https://mega.nz/file/U45gURTT#5keiFmErffh6aH3rtg-UkgG3y9wrhE-k_8hVAZjnToM)
 * [Wanko to Kurasou](https://mega.nz/file/1xwg1D6A#wEsDGdr2ekLO79ZWDDNP2oNXmaSUuSU5t5-uUxE5zE8)
 * [Who is Mike? (Russian)](https://mega.nz/file/Q5pWEQyC#ldaZLTxE2Dz4rYrOQj_3Vj0fwsd2ti8cDdrpQEaL1yI)
-* [Yume Miru Kusuri](https://mega.nz/file/F8JU3KQB#5_gwCCBfOgRfVRRJJ793aW5x9Kcx4QcaaBvRWlaEo20)
+* [Yume Miru Kusuri](https://mega.nz/file/dpwWlCqA#zVBUNgM2euKwMZJLshPu23d0U0Smrc8OFPX-d3uaW_U)
 * [Шепотки (Russian)](https://mega.nz/file/N15SQSga#YTu1tH7GUqSQKE52qJES6-_Wab0Ua_C6GPS9aU0UzwU)
 
 ### Games (DS Res)
@@ -100,6 +103,7 @@
 ### Games (Packs)
 
 * [Google Drive - Android VNDS Novels Packs](https://drive.google.com/drive/folders/0B2ifkuwdJmWPbEJxbVQtazdLUWs?docId=0B2ifkuwdJmWPUWFZOHRPZHR4Rkk&ddrp=1&tid=0B2ifkuwdJmWPbEJxbVQtazdLUWs)
+* [Mega - Every Visual Novel Pack](https://mega.nz/folder/sl4ygIpK#sVHBXVCumZUn_wge8Kqx0A)
 * [Weeaboo.nl - Converter Packs](http://weeaboo.nl/download/)
 
 ### In Progress (Hi-res Packs)
