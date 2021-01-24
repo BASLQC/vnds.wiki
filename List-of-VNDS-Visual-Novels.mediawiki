@@ -28,6 +28,13 @@
 | Complete
 | [https://vndb.org/v29153 Addendum]
 |-
+| Air Pressure
+| TBA
+| N/A
+| [https://mega.nz/file/M54AgK5Z#9woS5miH70NsxBOmXE8wlGyiWRxEZRoHz8fVtyYTPus Russian]
+| Complete
+| [https://vndb.org/v4118 Air Pressure]
+|-
 | Anon's Nice Day
 | TBA
 | [https://mega.nz/file/FwZxyQzD#Fy3lC6AjzrovlA3fWRkEChJLyBwg9MOszqERbD9Y6CA English]
@@ -62,6 +69,13 @@
 | [https://mega.nz/file/pgxWiBgB#R7yJEedYA3atkz3fvfJLdUskWczgEqT6gkZuBfKCcv8 English]
 | Incomplete
 | [https://vndb.org/v88 ef - a fairy tale of the two.]
+|-
+| Essence Hunt
+| TBA
+| N/A
+| [https://mega.nz/file/wkhUXaAa#Oa4RKuFLNUEva4dJEatS2mOuPzNHRAoq-0d1Kx08ZeQ Russian]
+| Complete
+| [https://vndb.org/v21367 Essence Hunt]
 |-
 | Ever 17
 | anonl
@@ -105,6 +119,13 @@
 | Complete
 | [https://vndb.org/v67 Higurashi no Naku Koro ni]
 |-
+| Hikari no Valusia
+| TBA
+| N/A
+| [https://mega.nz/file/15pUlCRY#o2bCCScRTj8HToGj3qhKWb0zSYLyf3M_CKJfXJanPlw Russian]
+| Complete
+| [https://vndb.org/v2390 Hikari no Valusia ~What a Beautiful Hopes~]
+|-
 | Hurricane R4
 | TBA
 | [https://mega.nz/file/ok5GDaJb#gIuoW_0tCMNEBdiktt4_8IOUNOGWLwy9fya11A2x0aU English]
@@ -125,6 +146,13 @@
 | [https://mega.nz/file/lkYHhaba#9wEsP1Nks0WAkN1F1_aKb0nClowiAw_UAV_j3hRMgU8 English]
 | Complete
 | [https://vndb.org/v33 Kanon]
+|-
+| Katawa Shoujo (1-й акт)
+| TBA
+| N/A
+| [https://mega.nz/file/1wogGITR#AMIn8l3R4S2EVPw6HHUn5KeKJHJJ-FcsFtXMXOd3h1c Russian]
+| Incomplete
+| [https://vndb.org/v945 Katawa Shoujo]
 |-
 | Kikokugai - The Cyber Slayer
 | TBA
@@ -188,6 +216,13 @@
 | N/A
 | Complete
 | [https://vndb.org/v53 Otoko Dogeza Jigoku]
+|-
+| Phenomeno
+| TBA
+| N/A
+| [https://mega.nz/file/59owWYoR#_j4OHVOmkUJbsKp6a22umEmHUGLzitf0wihy5oVgtsw Russian]
+| Complete
+| [https://vndb.org/v10526 Phenomeno - Mitsurugi Yoishi wa Kowagaranai]
 |-
 | Plain Song
 | Dilt
@@ -364,6 +399,13 @@
 | Complete
 | [https://vndb.org/v812 Wanko to Kurasou]
 |-
+| Who is Mike
+| TBA
+| N/A
+| [https://mega.nz/file/Q5pWEQyC#ldaZLTxE2Dz4rYrOQj_3Vj0fwsd2ti8cDdrpQEaL1yI Russian]
+| Complete
+| [https://vndb.org/v17407 Who is Mike?]
+|-
 | Yume Miru Kusuri
 | TBA
 | [https://mega.nz/file/c1g0nSaQ#cn_IQmxrwuPuWZ29w9kxoGYUtGKl57B67gGRC2a3Qxk English]
@@ -377,4 +419,11 @@
 | N/A
 | Complete
 | [https://vndb.org/v44 Yume Miru Kusuri]
+|-
+| Шепотки
+| TBA
+| N/A
+| [https://mega.nz/file/N15SQSga#YTu1tH7GUqSQKE52qJES6-_Wab0Ua_C6GPS9aU0UzwU Russian]
+| Complete
+| N/A
 |}
