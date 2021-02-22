@@ -277,4 +277,8 @@ Make sure you have fun as well.
 | The script format documentation.
 | All
 |-
+| Script Checker
+| [http://www.mediafire.com/file/fjc4i9upj9i7k4e/VNDS_Script_Checker_Beta.7z/file VNDS Script Checker]
+| Checks VNDS scripts for mistakes. The download link for the latest version stopped working, so this is the beta version.
+| Windows
 |}
