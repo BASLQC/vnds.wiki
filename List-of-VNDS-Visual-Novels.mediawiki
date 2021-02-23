@@ -5,425 +5,425 @@
 ! Download (SD)
 ! Download (HD)
 ! Status
-! VNDB
+! Links
 |-
 | (AA) Walkthrough VNDS
 | Gaidai
 | [https://mega.nz/file/s54igYTJ#pe6WFaUzqGYFjEgdPcKqwzjRkMG0JSSzzSDB4_3Fd94 English]
 | [https://mega.nz/file/pxYSnKrZ#bCa3x_qDMu52QtyRikYzkud1iWpz87sy6ON2V2xWmyM English]
 | Complete
-| N/A
+| Thread (Posts [https://web.archive.org/web/20120312235424/http://digital-haze.net/ch/vnds/kareha.pl/1315026400/l50 1-12], [https://web.archive.org/web/20120626191627/http://digital-haze.net/ch/vnds/index.html#18 12-21])
 |-
 | Adagio
 | CXBlackCatXD
 | [https://mega.nz/file/x8wUnQhS#WGUw6yW6opXZg84iEluHO8z17ai58C996hxDOIScj7o English]
 | [https://mega.nz/file/pxYSnKrZ#bCa3x_qDMu52QtyRikYzkud1iWpz87sy6ON2V2xWmyM English]
 | Complete
-| [https://vndb.org/v222 Adagio]
+| [http://vnjs.thatplayer.com Game], [https://web.archive.org/web/20140219093539/http://digital-haze.net/ch/vnds/kareha.pl/1242706897 Thread], [https://vndb.org/v222 VNDB]
 |-
 | Addendum
 | ShinseiTom
 | [https://mega.nz/file/YkxkVSZA#53BoB1xDdbKwOpUyX7oSx94eST2742hKepNoJdkXUY8 English]
 | N/A
 | Complete
-| [https://vndb.org/v29153 Addendum]
+| [https://web.archive.org/web/20100216085437/http://www.digital-haze.net/ch/vnds/kareha.pl/1257420059/ Thread], [https://vndb.org/v29153 VNDB]
 |-
 | Air Pressure
 | VaYurik
 | N/A
 | [https://mega.nz/file/M54AgK5Z#9woS5miH70NsxBOmXE8wlGyiWRxEZRoHz8fVtyYTPus Russian]
 | Complete
-| [https://vndb.org/v4118 Air Pressure]
+| [http://vayurik.ru/vnds/play_game.html#air_pressure Game], [https://vndb.org/v4118 VNDB]
 |-
 | Anon's Nice Day
-| Jake Probst?
+| Jake Probst
 | [https://mega.nz/file/FwZxyQzD#Fy3lC6AjzrovlA3fWRkEChJLyBwg9MOszqERbD9Y6CA English]
 | [https://mega.nz/file/4sZyCSjI#dqDCiJMTHzt1lXBzXNs1kvkuHK0w6FbtwVSk6yBTrec English]
 | Complete
-| [https://vndb.org/v30380 Anon's Nice Day]
+| [https://web.archive.org/web/20130913040255/http://digital-haze.net/files/vnds/novels/anonsniceday/ChangeLog Changelog], [https://web.archive.org/web/20140218222855/http://digital-haze.net/projects/vnds.html Site], [https://vndb.org/v30380 VNDB]
 |-
 | Ballad of an Evening Butterfly
 | CXBlackCatXD
 | [https://mega.nz/file/Y94ilShL#6rN_qpW4v1Df2Zof-FIjVLaZ7fHGnl0hd6tZGvIH1L8 English]
 | [https://mega.nz/file/o8RQFS4Q#Sn9GFz3q-tXSUgdSdjIAzUlLPHzWIyDMet_7AZ6G3Bo English]
 | Complete
-| [https://vndb.org/v91 Yachoukitan]
+| [https://web.archive.org/web/20130913035602/http://digital-haze.net/ch/vnds/kareha.pl/1239283809/ Thread], [https://vndb.org/v91 VNDB]
 |-
 | Clannad
 | Boincel, Sokudo, Unyu
 | [https://mega.nz/file/MpgUwSoQ#l5Za1XymojItrs9Tk47L9rFlUup4V6bM6-J0Vq_ev68 English]
 | N/A
 | Incomplete
-| [https://vndb.org/v4 Clannad]
+| Thread 1 (Posts [https://web.archive.org/web/20100511024554/http://digital-haze.net/ch/vnds/kareha.pl/1237976949/ 1-125], [https://web.archive.org/web/20100604215856/http://digital-haze.net/ch/vnds/kareha.pl/1237976949/l50 79-128]), [https://web.archive.org/web/20101205113404/http://digital-haze.net/ch/vnds/kareha.pl/1276442564/ Thread 2], [https://vndb.org/v4 VNDB]
 |-
 | Cross Channel
 | anonl
 | [https://mega.nz/file/0t5ATSAR#U1k7xRWu7qZQ_jPeOwJc1U5_ZNTmLSfmbcSWyWq1Ua8 English]
 | [https://mega.nz/file/1ooiiZJb#79hatwkvI5Y83-tysWfwCU1KOgAPHcUrOwceo5qa_Rg English]
 | Complete
-| [https://vndb.org/v66 Cross†Channel]
+| [https://weeaboo.nl/tag/crosschannel/ Site], [https://web.archive.org/web/20131120012717/http://digital-haze.net/ch/vnds/kareha.pl/1257086414/ Thread], [https://vndb.org/v66 VNDB]
 |-
 | ef_first
 | nnb1
 | TBA
 | [https://mega.nz/file/pgxWiBgB#R7yJEedYA3atkz3fvfJLdUskWczgEqT6gkZuBfKCcv8 English]
 | Complete
-| [https://vndb.org/v88 ef - a fairy tale of the two.]
+| [https://4pda.ru/forum/index.php?showtopic=322044&st=180#entry26410963 Thread], [https://vndb.org/v88 VNDB]
 |-
 | Essence Hunt
 | VaYurik
 | N/A
 | [https://mega.nz/file/wkhUXaAa#Oa4RKuFLNUEva4dJEatS2mOuPzNHRAoq-0d1Kx08ZeQ Russian]
 | Complete
-| [https://vndb.org/v21367 Essence Hunt]
+| [http://vayurik.ru/vnds/play_game.html#essence Game], [https://vndb.org/v21367 VNDB]
 |-
 | Ever 17
 | anonl
 | [https://mega.nz/file/MgggSY4D#WRxJqpwlmUk4Ii-dR-2COXUPmdPGEGF1hJ6Zo3T_nQY English]
 | [https://mega.nz/file/cswwyZIA#b-cGgAN41vZbY5lGSWMsyu--kHGH75RO5C7YVR0AHIs English]
 | Complete
-| [https://vndb.org/v17 Ever17 -The Out of Infinity-]
+| [http://vayurik.ru/vnds/play_game.html#ever17 Game], [https://web.archive.org/web/20131211002622/http://digital-haze.net/ch/vnds/kareha.pl/1306514303/ Thread], [https://vndb.org/v17 VNDB]
 |-
 | Fate Stay Night
 | anonl
 | [https://mega.nz/file/ws5ElYpZ#V_XdFbrvLJfVThszMOxDduTUzU14MgiVL7H5CZDo7UE English]
 | [https://mega.nz/file/Z9oykTwQ#u9MsA0FZmE3x2OFB5_IzD-KrgRPpf5_Mx82H-dc0wXQ English]
 | Complete
-| [https://vndb.org/v11 Fate/Stay Night]
+| [https://weeaboo.nl/tag/fsn/ Site], [https://vndb.org/v11 VNDB]
 |-
 | G-Senjou no Maou
 | Dark09
 | [https://mega.nz/file/MgggSY4D#WRxJqpwlmUk4Ii-dR-2COXUPmdPGEGF1hJ6Zo3T_nQY English]
 | [https://mega.nz/file/h4JgFAiC#AJyzlNMdegKw08_sScy2cnE5KC9JVnbbYfVVbNDTm38 English]
 | Incomplete
-| [https://vndb.org/v211 G-senjou no Maou]
+| [https://drive.google.com/drive/folders/0B2ifkuwdJmWPSDFnR3REMUpJMGM?docId=0B2ifkuwdJmWPUWFZOHRPZHR4Rkk&ddrp=1&tid=0B2ifkuwdJmWPbEJxbVQtazdLUWs Project Drive], [https://vndb.org/v211 VNDB], [https://web.archive.org/web/20141008165129/http://digital-haze.net/vndswiki/index.php?title=G_Senjou_No_Maou Wiki]
 |-
 | Hanabira 4 - Sara x Kaede (SH4)
 | Raidosu
 | [https://mega.nz/file/1pwUAY5Z#usESbP7nJU8NWbKdyPSX4VVMknOw0mHkkudAUerOJKM English]
 | [https://mega.nz/file/o9QghSRZ#B-9UyGxtSbcuo-xcwTy5sAoOZ_ZP7SdbEOJ-tlvV64M English]
 | Complete
-| [https://vndb.org/v926 Sono Hanabira ni Kuchizuke o: Itoshisa no Photograph]
+| Thread (Posts [https://web.archive.org/web/20110820064236/http://digital-haze.net/ch/vnds/kareha.pl/1266948515/l50 1-49], [https://web.archive.org/web/20120823095813/http://digital-haze.net/ch/vnds/index.html#7 69-78], [https://web.archive.org/web/20121027223352/http://digital-haze.net/ch/vnds/index.html#7 77-86], [https://web.archive.org/web/20130418152244/http://digital-haze.net/ch/vnds/index.html#1 85-94], [https://web.archive.org/web/20130528164151/http://digital-haze.net/ch/vnds/index.html#1 91-100], [https://web.archive.org/web/20140111185739/http://digital-haze.net/ch/vnds/index.html#10 107-116]), [https://vndb.org/v926 VNDB]
 |-
 | Higurashi no Naku Koro ni Kai
 | anonl
 | [https://mega.nz/file/ltgUwIaJ#NQyvfOfk4U56LZ_jrGxKcrsgGhiEQ923T82f3L0yPqU English]
 | [https://mega.nz/file/15xgADZL#LLZgneDaMI4gVj8-L9cXYJ7K5c2GzaTz7rMKYcp-dX8 English]
 | Complete
-| [https://vndb.org/v68 Higurashi no Naku Koro ni Kai]
+| [https://weeaboo.nl/tag/higurashi/ Site], Thread (Posts [https://web.archive.org/web/20111210081512/http://digital-haze.net/ch/vnds/kareha.pl/1304864679/l50 1-46], [https://web.archive.org/web/20120626191627/http://digital-haze.net/ch/vnds/index.html#19 42-51], [https://web.archive.org/web/20130418152244/http://digital-haze.net/ch/vnds/index.html#19 48-57]), [https://vndb.org/v68 VNDB]
 |-
 | Higurashi no Naku Koro ni
 | anonl
 | [https://mega.nz/file/94pmwSJL#E_p4eAisytM6hvZG7LEoZuUbos_ZKQVBXUMdDd0sC80 English]
 | [https://mega.nz/file/otBnRAia#U-Gks-SLzdauO6kxOuM6dyAIjlxIQID3sfK_8rd3H-g English]
 | Complete
-| [https://vndb.org/v67 Higurashi no Naku Koro ni]
+| [https://weeaboo.nl/tag/higurashi/ Site], Thread (Posts [https://web.archive.org/web/20111210081512/http://digital-haze.net/ch/vnds/kareha.pl/1304864679/l50 1-46], [https://web.archive.org/web/20120626191627/http://digital-haze.net/ch/vnds/index.html#19 42-51], [https://web.archive.org/web/20130418152244/http://digital-haze.net/ch/vnds/index.html#19 48-57]), [https://vndb.org/v67 VNDB]
 |-
 | Hikari no Valusia
 | Viktoria Vasilyeva
 | N/A
 | [https://mega.nz/file/15pUlCRY#o2bCCScRTj8HToGj3qhKWb0zSYLyf3M_CKJfXJanPlw Russian]
 | Complete
-| [https://vndb.org/v2390 Hikari no Valusia ~What a Beautiful Hopes~]
+| [https://vk.com/topic-69564393_32152307 Thread], [https://vndb.org/v2390 VNDB]
 |-
 | Hurricane R4
-| ShinseiTom?
+| ShinseiTom
 | [https://mega.nz/file/ok5GDaJb#gIuoW_0tCMNEBdiktt4_8IOUNOGWLwy9fya11A2x0aU English]
 | N/A
 | Incomplete
-| N/A
+| [https://web.archive.org/web/20100929173520/http://digital-haze.net/ch/vnds/#18 Thread]
 |-
 | Kagetsu Toyah
 | Synthicify
 | [https://mega.nz/file/51w0kCTT#FeZiWw57M_W1SgRnOJ6gpaMnPJgSsBs1mn1CfBi2B6M English]
 | [https://mega.nz/file/IhggRKTI#W6iSQmEYqnxydRQqlX1WDCDlcvv1VGos8qKhnlh28gc English]
 | Complete
-| [https://vndb.org/v47 Kagetsu Tooya]
+| [https://vndb.org/v47 VNDB]
 |-
 | Kanon
-| felixsrg
+| felixsrg, Synthicify
 | [https://mega.nz/file/NkIn3SoQ#Gle186dBoejT8sgkvOeVhGcksY21oe-Uw2dOmPPUu3A English]
 | [https://mega.nz/file/lkYHhaba#9wEsP1Nks0WAkN1F1_aKb0nClowiAw_UAV_j3hRMgU8 English]
 | Complete
-| [https://vndb.org/v33 Kanon]
+| [https://vndb.org/v33 VNDB]
 |-
 | Katawa Shoujo (1-й акт)
 | VaYurik
 | N/A
 | [https://mega.nz/file/1wogGITR#AMIn8l3R4S2EVPw6HHUn5KeKJHJJ-FcsFtXMXOd3h1c Russian]
 | Complete
-| [https://vndb.org/v945 Katawa Shoujo]
+| [http://vayurik.ru/vnds/play_game.html#ks Game], [https://vndb.org/v945 VNDB]
 |-
 | Kikokugai - The Cyber Slayer
 | Anonymous
 | [https://mega.nz/file/Z9wWUIwT#fUMVtAzVgY3dou_Z8voN00Cr-9duVrjlVmeuVQ3jsRk English]
 | N/A
 | Complete
-| [https://vndb.org/v183 Kikokugai - The Cyber Slayer]
+| [https://gbatemp.net/threads/vnds-converted-novels.503610/page-2#post-8661322 Thread], [https://vndb.org/v183 VNDB]
 |-
 | Kira - Snowdrop
 | Gaidai
 | [https://mega.nz/file/5l41TbbI#PAYhvP-4A1yVg-vPbfajXj_g-dRl-pIvF_4llYD5o4g English]
 | [https://mega.nz/file/JoRiCIjQ#OJg53UrQampcbBZGgAJcFUgjowSXsnrplXdSR2GMr4I English]
 | Complete
-| [https://vndb.org/v6 Yukibana -Kira-]
+| [http://vnjs.thatplayer.com Game], [Thread (Posts [https://web.archive.org/web/20111210083634/http://digital-haze.net/ch/vnds/kareha.pl/1287630771/l50 1-17], [https://web.archive.org/web/20121027223352/http://digital-haze.net/ch/vnds/index.html#18 14-23]), [https://vndb.org/v6 VNDB]
 |-
 | Kira Kira
 | anonl
 | [https://mega.nz/file/8g4CkaIb#t8g3_bA-Xt8YPHe8_pHPSLF8ykuuEUE8smATLNbZ0VQ English]
 | [https://mega.nz/file/MtwABB4C#A0KGU62TKei7cIs6XpOP2SHkhLYbnMWtayPsqrU8vow English]
 | Complete
-| [https://vndb.org/v414 Kira☆Kira]
+| [https://weeaboo.nl/tag/kirakira/ Site], [https://web.archive.org/web/20140219201452/http://digital-haze.net/ch/vnds/kareha.pl/1301800363/l50 Thread], [https://vndb.org/v414 VNDB]
 |-
 | Lara's Escape
 | Dark09
 | TBA
 | [https://mega.nz/file/F9p0URAB#uZOOvwVbtnzFmiQWSjvUMkA1ScdD78bAomy2RIjst9w English]
 | Incomplete
-| N/A
+| [https://www.deviantart.com/dark0901/art/Lara-s-Escape-VNDS-Game-531508201 Site]
 |-
 | Lonely Yuri
 | CXBlackCatXD
 | [https://mega.nz/file/F0p0VYxJ#vyEvQNkqTFZFOHXdyqkO7eR3Y5lqNlgqsXdJ66xgKr8 English]
 | N/A
 | Incomplete
-| [https://vndb.org/v10569 Kodoku ni Kiku Yuri]
+| [https://web.archive.org/web/20140111185739/http://digital-haze.net/ch/vnds/index.html#20 Thread], [https://vndb.org/v10569 VNDB]
 |-
 | Narcissu 2 - R3
 | ShinseiTom
 | [https://mega.nz/file/10oy1YqK#ggm7TVrMdSoabU6wenQZtarHYDRuFHE7yFojEsxcRXg English]
 | [https://mega.nz/file/ZoAyxI6C#72xVZmCrB8mBniN2KUKY-lU0EZsPvo9J1XxhwgvTIfE English]
 | Complete
-| [https://vndb.org/v10 Narcissu], [https://vndb.org/v70 Narcissu Side 2nd]
+| [http://vnjs.thatplayer.com Game], [https://web.archive.org/web/20131112003937/http://digital-haze.net/ch/vnds/kareha.pl/1274853628/ Thread], [https://vndb.org/v10 VNDB 1], [https://vndb.org/v70 VNDB 2]
 |-
 | Never 7
 | anonl
 | [https://mega.nz/file/ZtxG2S7Q#8brQHcb73JbV3KoXfVbs4_igBWuN4dqP7PiwPjR8pM0 English]
 | [https://mega.nz/file/Eh4S2TJC#vvfsUyNFioGnaI9FBUuU1tkTMZAdn1ExizebAYa1z0Y English]
 | Complete
-| [https://vndb.org/v248 Never7 - The End of Infinity]
+| [https://weeaboo.nl/tag/never7/ Site], [https://vndb.org/v248 VNDB]
 |-
 | Niji no Kanata ni
 | Gaidai
 | [https://mega.nz/file/hs4UFQKJ#GpEmwnQiWIpeheOCcy_mkRYNUO1BuzDUY4uPIkZPVkE English]
 | [https://mega.nz/file/1kQwxaTS#bCvtE0zpYPV8pcGCq0ieF8Z8IiRN9Pyig_D5Fhh3RUI English]
 | Complete
-| [https://vndb.org/v3973 Niji no Kanata ni]
+| Thread (Posts [https://web.archive.org/web/20111210084032/http://digital-haze.net/ch/vnds/kareha.pl/1317699756/ 1-17], [https://web.archive.org/web/20120823095813/http://digital-haze.net/ch/vnds/index.html#5 11-20]), [https://vndb.org/v3973 VNDB]
 |-
 | OMGWTFOTL
-| Jake Probst?
+| Jake Probst
 | [https://mega.nz/file/s5ghlYRL#WuppwNZxWFvXm74a1dlvnrGu_QjUKX4OBjy1qAbjUBo English]
 | N/A
 | Complete
-| [https://vndb.org/v53 Otoko Dogeza Jigoku]
+| [https://web.archive.org/web/20130913035622/http://digital-haze.net/files/vnds/novels/omgwtfotl/ChangeLog Changelog], [https://web.archive.org/web/20140218222855/http://digital-haze.net/projects/vnds.html Site], [https://vndb.org/v53 VNDB]
 |-
 | Phenomeno
 | VNRight
 | N/A
 | [https://mega.nz/file/59owWYoR#_j4OHVOmkUJbsKp6a22umEmHUGLzitf0wihy5oVgtsw Russian]
 | Complete
-| [https://vndb.org/v10526 Phenomeno - Mitsurugi Yoishi wa Kowagaranai]
+| [http://vayurik.ru/vnds/play_game.html#phenomeno Game], [https://4pda.ru/forum/index.php?s=&showtopic=322044&view=findpost&p=31489445 Thread], [https://vndb.org/v10526 VNDB]
 |-
 | Plain Song
 | Dilt
 | [https://mega.nz/file/Fgp0wCBS#fR3uJS-5x4sj6DMaKn5eCqRGwzahOvEoB0owQmg7R5M English]
 | N/A
 | Complete
-| [https://vndb.org/v289 Uta], [https://vndb.org/v290 Uta Christmas]
+| [https://web.archive.org/web/20130913040251/http://digital-haze.net/ch/vnds/kareha.pl/1239946849 Thread], [https://vndb.org/v289 VNDB 1], [https://vndb.org/v290 VNDB 2]
 |-
-| Planetarian ~The Reverie of a Little Planet~
-| NoobieYao
+| [https://github.com/BASLQC/vnds/wiki/Planetarian Planetarian ~The Reverie of a Little Planet~]
+| CXBlackCatXD, Hogan, NoobieYao
 | [https://mega.nz/file/J8xmlJrC#Ojd1sXFU8hQmmkiAlRzjt3WMhkCxq0I_GSd1Q7IM8r8 English]
 | N/A
 | Complete
-| [https://vndb.org/v34 Planetarian ~Chiisana Hoshi no Yume~]
+| [https://web.archive.org/web/20140219104036/http://www.digital-haze.net/ch/vnds/kareha.pl/1240190127 Thread], [https://vndb.org/v34 VNDB]
 |-
 | Red Shift
 | Dilt
 | [https://mega.nz/file/9kwkRShD#rHnkw5tGc5IkW0UUa9mzsBiJke6IlwbB-H4jqDSBGVg English]
 | [https://mega.nz/file/U4BiDSoD#MCLc6C48geVAWYLFGSLWSwyyUO_ibXY7TtuSnuH6xg8 English]
 | Complete
-| [https://vndb.org/v52 Tokoyo no Hoshizora]
+| [http://vnjs.thatplayer.com Game], [https://web.archive.org/web/20130913035607/http://digital-haze.net/ch/vnds/kareha.pl/1239829088 Thread], [https://vndb.org/v52 VNDB]
 |-
 | Runaway City
 | Facesforce
 | [https://mega.nz/file/U5omwYhB#x_lvMguh9vj4QQLFqtxhTbQ2BwSTQWWJFYDHdYnmso4 English]
 | N/A
 | Incomplete
-| [https://vndb.org/v843 Meisou Toshi]
+| Thread (Posts [https://web.archive.org/web/20110824191213/http://digital-haze.net/ch/vnds/kareha.pl/1302067099/ 1-45], [https://web.archive.org/web/20111231162847/http://digital-haze.net/ch/vnds/index.html#17 45-54], [https://web.archive.org/web/20121027223352/http://digital-haze.net/ch/vnds/index.html#12 47-56]), [https://vndb.org/v843 VNDB]
 |-
 | Saya's song
 | Anonymous
 | [https://mega.nz/file/ElgyWYKZ#059i8No6hkRBSydc3ifRpwBM-iMZXHL0owNRZ1mq85Q English]
 | [https://mega.nz/file/UtRESKzZ#ovOL1uIuxSEFZmpG5tl-U67Iri-ABXrV7-DL1dBYYQQ English]
 | Complete
-| [https://vndb.org/v97 Saya no Uta]
+| [http://vnjs.thatplayer.com Game], [https://web.archive.org/web/20130913035557/http://digital-haze.net/ch/vnds/kareha.pl/1232303013 Thread], [https://vndb.org/v97 VNDB]
 |-
 | Sekien no Inganock
 | anonl
 | [https://mega.nz/file/k44wjYLA#JN-Eq3xafaGfo0G0Uv_Bjkt840dP4XJbL1FcsOod61Y English]
 | [https://mega.nz/file/x94AwKrZ#s4C_mPJXhVtZiXzSLe-mRaas4TNI-9GiRim65VMNUDk English]
 | Complete
-| [https://vndb.org/v417 Sekien no Inganock -What a Beautiful People-]
+| [https://weeaboo.nl/tag/inganock/ Site], [https://web.archive.org/web/20120418144719/http://digital-haze.net/ch/vnds/index.html#3 Thread], [https://vndb.org/v417 VNDB]
 |-
 | Shikkoku no Sharnoth
 | anonl
 | [https://mega.nz/file/E8giQKYK#FXsoM68Kmyd1rZYYyKcij1BpsazD8smj3XAfmYIolBI English]
 | [https://mega.nz/file/41h2hYzB#jY-lp1t8B5hH94BoqBUoZ7egTX--kExFKOoqUZp6zt0 English]
 | Complete
-| [https://vndb.org/v1027 Shikkoku no Sharnoth -What a Beautiful Tomorrow-]
+| [https://weeaboo.nl/tag/sharnoth/ Site], [https://web.archive.org/web/20120418144719/http://digital-haze.net/ch/vnds/index.html#5 Thread], [https://vndb.org/v1027 VNDB]
 |-
 | Sono Hanabira ni Kuchiduke wo - My Dear Prince (SH2)
 | Raidosu
 | [https://mega.nz/file/hwwE2IBI#jjmnHUeMyLFfU_GRgCTj60E8qEbBtrUZlzA7wUBpwOQ English]
 | [https://mega.nz/file/t0Z0BSiR#LgAIJO1Re7qwIeO9eLnq8Wtum-g56GGn2tlRNJIKSoE English]
 | Complete
-| [https://vndb.org/v922 Sono Hanabira ni Kuchizuke o: Watashi no Ouji-sama]
+| Thread (Posts [https://web.archive.org/web/20110820064236/http://digital-haze.net/ch/vnds/kareha.pl/1266948515/l50 1-49], [https://web.archive.org/web/20120823095813/http://digital-haze.net/ch/vnds/index.html#7 69-78], [https://web.archive.org/web/20121027223352/http://digital-haze.net/ch/vnds/index.html#7 77-86], [https://web.archive.org/web/20130418152244/http://digital-haze.net/ch/vnds/index.html#1 85-94], [https://web.archive.org/web/20130528164151/http://digital-haze.net/ch/vnds/index.html#1 91-100], [https://web.archive.org/web/20140111185739/http://digital-haze.net/ch/vnds/index.html#10 107-116]), [https://vndb.org/v922 VNDB]
 |-
 | Sono Hanabira ni Kuchiduke wo (SH1)
 | Raidosu
 | [https://mega.nz/file/hppAHaoR#vY-iX3c300Dm0mkGSlTxVE9ZNKPRx98egy0yloVTL1w English]
 | [https://mega.nz/file/JwAmAQSA#4WAJPN01t9vw8PP5PDehedBETMn4xNFKXIIXoJkNCiY English]
 | Complete
-| [https://vndb.org/v917 Sono Hanabira ni Kuchizuke o]
+| Thread (Posts [https://web.archive.org/web/20110820064236/http://digital-haze.net/ch/vnds/kareha.pl/1266948515/l50 1-49], [https://web.archive.org/web/20120823095813/http://digital-haze.net/ch/vnds/index.html#7 69-78], [https://web.archive.org/web/20121027223352/http://digital-haze.net/ch/vnds/index.html#7 77-86], [https://web.archive.org/web/20130418152244/http://digital-haze.net/ch/vnds/index.html#1 85-94], [https://web.archive.org/web/20130528164151/http://digital-haze.net/ch/vnds/index.html#1 91-100], [https://web.archive.org/web/20140111185739/http://digital-haze.net/ch/vnds/index.html#10 107-116]), [https://vndb.org/v917 VNDB]
 |-
 | Sono Hanabira ni Kuchizuke wo - Sweet Enchanting Kisses (SH7)
 | Raidosu
 | [https://mega.nz/file/B4x0WYCC#e3RWuP3gD-7I3ZWb7w_ht4O32WJIezGDehPlY5Tw1d4 English]
 | [https://mega.nz/file/wkJC0KTJ#6hASLHHa08QVFjjyWUOw0kPPg8PKmCpo68XtO8EwLns English]
 | Complete
-| [https://vndb.org/v3031 Sono Hanabira ni Kuchizuke o: Amakute Hoshikute Torokeru Chuu]
+| Thread (Posts [https://web.archive.org/web/20110820064236/http://digital-haze.net/ch/vnds/kareha.pl/1266948515/l50 1-49], [https://web.archive.org/web/20120823095813/http://digital-haze.net/ch/vnds/index.html#7 69-78], [https://web.archive.org/web/20121027223352/http://digital-haze.net/ch/vnds/index.html#7 77-86], [https://web.archive.org/web/20130418152244/http://digital-haze.net/ch/vnds/index.html#1 85-94], [https://web.archive.org/web/20130528164151/http://digital-haze.net/ch/vnds/index.html#1 91-100], [https://web.archive.org/web/20140111185739/http://digital-haze.net/ch/vnds/index.html#10 107-116]), [https://vndb.org/v3031 VNDB]
 |-
 | Sono Hanabira ni Kuchizuke wo - Whisper With A Kiss (SH6)
 | Raidosu
 | [https://mega.nz/file/Nl5WTYYa#XFJWsAwjlP4n8jdEMKwWZPIeotTDFyHYmsGnYZFjxLo English]
 | [https://mega.nz/file/hkBEUQZC#bQPQ97BRvkEc1ohQkr35tICy8MJYoEBdG7WSZWN2uac English]
 | Complete
-| [https://vndb.org/v2511 Sono Hanabira ni Kuchizuke o: Kuchibiru to Kiss de Tsubuyaite]
+| Thread (Posts [https://web.archive.org/web/20110820064236/http://digital-haze.net/ch/vnds/kareha.pl/1266948515/l50 1-49], [https://web.archive.org/web/20120823095813/http://digital-haze.net/ch/vnds/index.html#7 69-78], [https://web.archive.org/web/20121027223352/http://digital-haze.net/ch/vnds/index.html#7 77-86], [https://web.archive.org/web/20130418152244/http://digital-haze.net/ch/vnds/index.html#1 85-94], [https://web.archive.org/web/20130528164151/http://digital-haze.net/ch/vnds/index.html#1 91-100], [https://web.archive.org/web/20140111185739/http://digital-haze.net/ch/vnds/index.html#10 107-116]), [https://vndb.org/v2511 VNDB]
 |-
 | SonoHana - Dyed With An Angel's Petals (SH8)
 | Raidosu
 | [https://mega.nz/file/Vh5yCabZ#dRm2EGCTqtZsT2NUpOlPf6Rg0bvQUoiIKUiQv7aXxuA English]
 | N/A
 | Complete
-| [https://vndb.org/v3413 Sono Hanabira ni Kuchizuke o: Tenshi no Hanabira Zome]
+| Thread (Posts [https://web.archive.org/web/20110820064236/http://digital-haze.net/ch/vnds/kareha.pl/1266948515/l50 1-49], [https://web.archive.org/web/20120823095813/http://digital-haze.net/ch/vnds/index.html#7 69-78], [https://web.archive.org/web/20121027223352/http://digital-haze.net/ch/vnds/index.html#7 77-86], [https://web.archive.org/web/20130418152244/http://digital-haze.net/ch/vnds/index.html#1 85-94], [https://web.archive.org/web/20130528164151/http://digital-haze.net/ch/vnds/index.html#1 91-100], [https://web.archive.org/web/20140111185739/http://digital-haze.net/ch/vnds/index.html#10 107-116]), [https://vndb.org/v3413 VNDB]
 |-
 | SonoHana - Joined in Love With You (SH3)
 | Raidosu
 | [https://mega.nz/file/p1oi1KRS#29PUm-gQLffvX7rlDAeX3gEL4_YlbNQjo5Hp2ObO_Uo English]
 | [https://mega.nz/file/I5RQxAZQ#1ebi1vpnEGSsvUNzzasVFhicrwPbWbu3rifoQrJHQ5U English]
 | Complete
-| [https://vndb.org/v925 Sono Hanabira ni Kuchizuke o: Anata to Koibito Tsunagi]
+| Thread (Posts [https://web.archive.org/web/20110820064236/http://digital-haze.net/ch/vnds/kareha.pl/1266948515/l50 1-49], [https://web.archive.org/web/20120823095813/http://digital-haze.net/ch/vnds/index.html#7 69-78], [https://web.archive.org/web/20121027223352/http://digital-haze.net/ch/vnds/index.html#7 77-86], [https://web.archive.org/web/20130418152244/http://digital-haze.net/ch/vnds/index.html#1 85-94], [https://web.archive.org/web/20130528164151/http://digital-haze.net/ch/vnds/index.html#1 91-100], [https://web.archive.org/web/20140111185739/http://digital-haze.net/ch/vnds/index.html#10 107-116]), [https://vndb.org/v925 VNDB]
 |-
 | SonoHana - Sweet Grown-up Kisses (SH9)
 | Raidosu
 | [https://mega.nz/file/N5pyVSDT#Kz2NoslGJcnTBtuehPnW5iNxgnKhoV1Khjlx0290rz0 English]
 | [https://mega.nz/file/F4IClQ6b#dX-XPFr73j1hk2nqqr8hTYMovB54biunyFeAle1JC9s English]
 | Complete
-| [https://vndb.org/v5744 Sono Hanabira ni Kuchizuke o: Amakute Otona no Torokeru Chuu]
+| [https://github.com/BASLQC/vnds/issues/2 Site], [https://vndb.org/v5744 VNDB]
 |-
 | SonoHana - The Joy of Loving You (SH5)
 | Raidosu
 | [https://mega.nz/file/J45mwIhR#dCdV6sy3J-IRwmz184v3E9CEruc3atYdR1qObAUAVwU English]
 | [https://mega.nz/file/NkZGnChZ#Np3tFo8CS5apg2KdgBS0qvAhplbJsJ32KetUcBZ7RcY English]
 | Complete
-| [https://vndb.org/v938 Sono Hanabira ni Kuchizuke o: Anata o Suki na Shiawase]
+| Thread (Posts [https://web.archive.org/web/20110820064236/http://digital-haze.net/ch/vnds/kareha.pl/1266948515/l50 1-49], [https://web.archive.org/web/20120823095813/http://digital-haze.net/ch/vnds/index.html#7 69-78], [https://web.archive.org/web/20121027223352/http://digital-haze.net/ch/vnds/index.html#7 77-86], [https://web.archive.org/web/20130418152244/http://digital-haze.net/ch/vnds/index.html#1 85-94], [https://web.archive.org/web/20130528164151/http://digital-haze.net/ch/vnds/index.html#1 91-100], [https://web.archive.org/web/20140111185739/http://digital-haze.net/ch/vnds/index.html#10 107-116]), [https://vndb.org/v938 VNDB]
 |-
 | The Best Eroge Ever
 | Hogan
 | [https://mega.nz/file/M0QW2YDC#-KasFfvW4gA-spbV39KDD6UdVgpXfkVimhDDnUaI-RU English]
 | N/A
 | Complete
-| [https://vndb.org/v870 The Best Eroge Ever]
+| [https://web.archive.org/web/20140220202201/http://digital-haze.net/ch/vnds/kareha.pl/1257061163/ Thread], [https://vndb.org/v870 VNDB]
 |-
 | The Letter
 | T-Patch
 | [https://mega.nz/file/k442zA7Y#v4Ecuanv0KLEpRAvI-L5_8OiEnEm4U40gP4gm2qUSPY English]
 | N/A
 | Complete
-| [https://vndb.org/v1298 Tegami]
+| [https://web.archive.org/web/20130913040246/http://digital-haze.net/ch/vnds/kareha.pl/1238697618 Thread], [https://vndb.org/v1298 VNDB]
 |-
 | The World to Reverse -hallucinate-
 | CXBlackCatXD
 | [https://mega.nz/file/olxUiAIA#Gk1bTh_em0C_m1iFE4s_wHdE6FXAHSaMIIqIP4XzERc English]
 | N/A
 | Complete
-| [https://vndb.org/v287 The World to Reverse.]
+| [https://web.archive.org/web/20140219093539/http://digital-haze.net/ch/vnds/kareha.pl/1242706897 Thread], [https://vndb.org/v287 VNDB]
 |-
 | True Remembrance
 | anonl
 | [https://mega.nz/file/tloWzQ6a#AEvuhV7KBJMi1fQpo74gHegZlvNBOSjYllCluTbPQG0 English]
 | [https://mega.nz/file/clAwnCoY#qeZXL17iberwU2WB4Zqp1K7h1GzYPDItgKe23GI5jNY English]
 | Complete
-| [https://vndb.org/v103 True Remembrance]
+| [http://vnjs.thatplayer.com Game], [https://web.archive.org/web/20081011142956/http://weeaboo.nl/?cat=4 Site], [https://vndb.org/v103 VNDB]
 |-
 | Tsukihime Plus+Disc
 | Anonymous
 | [https://mega.nz/file/00xmFIyJ#UUahb48Ed8gQA2-iBWL4GqOlLfYmTCBX4UPPSBXEF48 English]
 | [https://mega.nz/file/MwQ1mKxA#c8I7mEYAjM9HJ9qNTJnNKc6XUItJ6f546qmxSXsd02g English]
 | Complete
-| [https://vndb.org/v49 Tsukihime Plus-Disc]
+| Thread (Posts [https://web.archive.org/web/20120311023741/http://digital-haze.net/ch/vnds/index.html#20 1-11], [https://web.archive.org/web/20131111230107/http://digital-haze.net/ch/vnds/index.html#17 8-17]), [https://vndb.org/v49 VNDB]
 |-
 | Tsukihime
-| Anonymous
+| Jake Probst
 | [https://mega.nz/file/xs5yBaRK#CSkDgHLUEyaOMtw1rQ3ykOu_F6aaeHgtj9zmgA8W9GQ English]
 | [https://mega.nz/file/0lgGHLjA#kh4sS7-_aJr38cqUO297x_9lT1NbspjE1YwXi6r_6Zw English]
 | Complete
-| [https://vndb.org/v7 Tsukihime]
+| [https://web.archive.org/web/20130913040300/http://digital-haze.net/files/vnds/novels/tsukihime/ChangeLog Changelog], [http://vayurik.ru/vnds/play_game.html#tsukihime Game], [https://vndb.org/v7 VNDB]
 |-
 | Umineko no Naku Koro ni Chiru
 | anonl
 | [https://mega.nz/file/UtwAXQhS#Nbak7pr7o0WEqhZtn1NFefWrdA69QjpA045cBTWT0D4 English]
 | [https://mega.nz/file/stpgxIoZ#WmaKLMXy3Nt8s_3H_gN7zxZhDGgEZKSiroSy_p3Ci00 English]
 | Complete
-| [https://vndb.org/v2153 Umineko no Naku Koro ni Chiru]
+| [https://weeaboo.nl/tag/umineko/ Site], [https://web.archive.org/web/20140218230102/http://www.digital-haze.net/ch/vnds/kareha.pl/1239593737 Thread], [https://vndb.org/v2153 VNDB]
 |-
 | Umineko no Naku Koro ni
 | anonl
 | [https://mega.nz/file/F8pSlapY#cg6XicDV74fEWXzLw92uNNhIn2bIzc-8t5x72KPYlUI English]
 | [https://mega.nz/file/U45gURTT#5keiFmErffh6aH3rtg-UkgG3y9wrhE-k_8hVAZjnToM English]
 | Complete
-| [https://vndb.org/v24 Umineko no Naku Koro ni]
+| [http://vayurik.ru/vnds/play_game.html#umineko Game], [https://weeaboo.nl/tag/umineko/ Site], [https://web.archive.org/web/20140218230102/http://www.digital-haze.net/ch/vnds/kareha.pl/1239593737 Thread], [https://vndb.org/v24 VNDB]
 |-
 | VNDS-TEST
 | ajusa
 | TBA
-| [https://mega.nz/file/k1o0SLza#aXn_542sfMRmlYBrsPzQ9GdDdN49oI5a2XuZBLd9fPU English]
+| [https://mega.nz/file/NgJ3gIiT#8U3LvjURMgBnBMKjIR8dHVoFYQHTdVGkQ_kdVLp5h-E English]
 | WIP
-| N/A
+| [https://github.com/ajusa/VNDS-TEST Site]
 |-
 | Wanko to Kurasou
 | ShinseiTom
 | [https://mega.nz/file/V1wGFK5T#_7P44eiAn6w4vEiG34x8KWee9QSDGsp2HhwSP_Jfq-E English]
 | [https://mega.nz/file/1xwg1D6A#wEsDGdr2ekLO79ZWDDNP2oNXmaSUuSU5t5-uUxE5zE8 English]
 | Complete
-| [https://vndb.org/v812 Wanko to Kurasou]
+| Thread (Posts [https://web.archive.org/web/20130213044125/http://digital-haze.net/ch/vnds/kareha.pl/1237086512/ 1-128], [https://web.archive.org/web/20140111185739/http://digital-haze.net/ch/vnds/index.html#5 122-131]), [https://vndb.org/v812 VNDB]
 |-
 | Who is Mike
 | VaYurik
 | N/A
 | [https://mega.nz/file/Q5pWEQyC#ldaZLTxE2Dz4rYrOQj_3Vj0fwsd2ti8cDdrpQEaL1yI Russian]
 | Complete
-| [https://vndb.org/v17407 Who is Mike?]
+| [http://vayurik.ru/vnds/play_game.html#mike Game], [https://vndb.org/v17407 VNDB]
 |-
 | Yume Miru Kusuri
 | VNRight
 | [https://mega.nz/file/c1g0nSaQ#cn_IQmxrwuPuWZ29w9kxoGYUtGKl57B67gGRC2a3Qxk English]
 | [https://mega.nz/file/dpwWlCqA#zVBUNgM2euKwMZJLshPu23d0U0Smrc8OFPX-d3uaW_U English]
 | Complete
-| [https://vndb.org/v44 Yume Miru Kusuri]
+| [https://4pda.ru/forum/index.php?s=&showtopic=322044&view=findpost&p=37764971 Thread], [https://vndb.org/v44 VNDB]
 |-
 | Yume wo Mita
 | Holyshin
 | [https://mega.nz/file/IhgCHAoC#NZX0PlHgr5dnPxOschbXmTBcB_zx4IK1SmH9LtU-Fk8 English]
 | N/A
 | Complete
-| [https://vndb.org/v5293 Yume wo Mita]
+| [https://web.archive.org/web/20111210094221/http://digital-haze.net/ch/vnds/kareha.pl/1287794546/l50 Thread], [https://vndb.org/v5293 VNDB]
 |-
 | Шепотки
 | VaYurik
 | N/A
 | [https://mega.nz/file/N15SQSga#YTu1tH7GUqSQKE52qJES6-_Wab0Ua_C6GPS9aU0UzwU Russian]
 | Complete
-| N/A
+| [http://vayurik.ru/vnds/play_game.html#shepotki Game]
 |}
