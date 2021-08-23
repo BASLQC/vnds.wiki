@@ -7,7 +7,7 @@ VNDS visual novels are distributed not as executables but rather as folders or a
 | VN3DS | ![](https://i.imgur.com/ZgLMTIR.png) | [GBAtemp](https://gbatemp.net/threads/w-i-p-vn3ds-visual-novel-interpreter-for-3ds-homebrew.396564/) | ✗ | ✗ | ✗ |
 <br>
 VNDSx<br>
-The original software. Originally developed by Jake Probst/ToasterMage as simply "VNDS", the x was added once anonl took over development. Despite having poor stability and lacking support for high quality and and graphics, VNDSx is still the recommended way to use VNDS on all DS family systems, owing to the incomplete state of the various alternatives.<br>
+The original software. Originally developed by Jake Probst/ToasterMage as simply "VNDS", the x was added once anonl took over development. Despite having poor stability and lacking support for high quality audio and graphics, VNDSx is still the recommended way to use VNDS on all DS family systems, owing to the incomplete state of the various alternatives.<br>
 <br>
 VNDS-LOVE<br>
 Cross-platform VNDS interpreter. Works well for the most part on PC and Switch, but 3DS and Android support is incomplete, so usage on those platforms is not recommended.<br>
