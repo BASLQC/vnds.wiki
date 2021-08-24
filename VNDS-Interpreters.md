@@ -32,7 +32,8 @@ Visual Novel Reader<br>
 An alternative to VNDS Interpreter created by Synthicify due to the inactivity of VNDS Interpreter's development. It uses a slightly extended command set known as VNDS++, but none of the new commands were ever used by any visual novels, even in Synthicify's own VNDS ports. Much like with VNDS Interpeter, the load feature must be bought to be used. Because it has less features than VNDS Interpreter, deviates from the standard VNDS command set, is a paid app and has severe issues with finding downloaded visual novels, it is recommended that you use VNDS Interpreter instead.<br>
 <br>
 TODO:<br>
-* VNJS<br>
-* VNDS-Online<br>
 * DarkVN<br>
-* Pretty sure I'm forgetting something else.
+* iVN<br>
+* VNDS-Online<br>
+* VNJS<br>
+* VNJSn<br>
