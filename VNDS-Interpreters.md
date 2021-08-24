@@ -29,4 +29,10 @@ VN3DS<br>
 VNDS Interpreter for the 3DS. Due to its early and abandoned state, it has all the limits of the original VNDSx (limited resolution) and more (no audio, no colored text, no custom fade length and a few poorly implemented commands). Its usage is not recommended.<br>
 <br>
 Visual Novel Reader<br>
-An alternative to VNDS Interpreter created by Synthicify due to the inactivity of VNDS Interpreter's development. It uses a slightly extended command set known as VNDS++, but none of the new commands were ever used by any visual novels, even in Synthicify's own VNDS ports. Much like with VNDS Interpeter, the load feature must be bought to be used. Because it has less features than VNDS Interpreter, deviates from the standard VNDS command set, is a paid app and has severe issues with finding downloaded visual novels, it is recommended that you use VNDS Interpreter instead.
+An alternative to VNDS Interpreter created by Synthicify due to the inactivity of VNDS Interpreter's development. It uses a slightly extended command set known as VNDS++, but none of the new commands were ever used by any visual novels, even in Synthicify's own VNDS ports. Much like with VNDS Interpeter, the load feature must be bought to be used. Because it has less features than VNDS Interpreter, deviates from the standard VNDS command set, is a paid app and has severe issues with finding downloaded visual novels, it is recommended that you use VNDS Interpreter instead.<br>
+<br>
+TODO:<br>
+* VNJS<br>
+* VNDS-Online<br>
+* DarkVN<br>
+* Pretty sure I'm forgetting something else.
