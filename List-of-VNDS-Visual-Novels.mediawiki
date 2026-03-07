@@ -2,7 +2,7 @@
 |-
 ! Name
 ! Author
-! Download (SD)
+! Download (DS)
 ! Download (HD)
 ! Status
 ! Links
