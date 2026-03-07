@@ -259,6 +259,13 @@
 | Complete
 | [https://web.archive.org/web/20130913035622/http://digital-haze.net/files/vnds/novels/omgwtfotl/ChangeLog Changelog], [https://web.archive.org/web/20140218222855/http://digital-haze.net/projects/vnds.html Site], [https://vndb.org/v53 VNDB]
 |-
+| Painted Walls
+| Gabriel Ledesma
+| TBA
+| [https://mega.nz/file/ohQXiLIC#AWsDWL3TMSGrEtGV8_0RT0L-evEp7U7b8_R1zd8nGI4 English]
+| Complete
+| [https://github.com/gja-ledesma/painted-walls-vnds Site], [https://vndb.org/v5408 VNDB]
+|-
 | Phenomeno
 | VNRight
 | N/A
