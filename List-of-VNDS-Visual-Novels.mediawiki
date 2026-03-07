@@ -14,6 +14,13 @@
 | Complete
 | Thread (Posts [https://web.archive.org/web/20120312235424/http://digital-haze.net/ch/vnds/kareha.pl/1315026400/l50 1-12], [https://web.archive.org/web/20120626191627/http://digital-haze.net/ch/vnds/index.html#18 12-21])
 |-
+| A Midsummer Day's Resonance
+| mint
+| [https://mega.nz/file/M4YBCRDT#gDAXqqavc_Sk4juk4EOat3LWodgQmHhGtpfkvYQ_SH8 English]
+| N/A
+| Complete
+| [https://vndb.org/v8 VNDB]
+|-
 | Adagio
 | CXBlackCatXD
 | [https://mega.nz/file/x8wUnQhS#WGUw6yW6opXZg84iEluHO8z17ai58C996hxDOIScj7o English]
@@ -69,6 +76,13 @@
 | [https://mega.nz/file/1ooiiZJb#79hatwkvI5Y83-tysWfwCU1KOgAPHcUrOwceo5qa_Rg English]
 | Complete
 | [https://web.archive.org/web/20211028153522/https://weeaboo.nl/tag/crosschannel/ Site], [https://web.archive.org/web/20131120012717/http://digital-haze.net/ch/vnds/kareha.pl/1257086414/ Thread], [https://vndb.org/v66 VNDB]
+|-
+| DDLC V5
+| mint
+| [https://mega.nz/file/Ut4zXZaL#5S5P7agQ6aicxTscpVPBbGttGqn5k7ppfzKTozn8wv8 English]
+| N/A
+| Complete
+| [https://vndb.org/v21905 VNDB]
 |-
 | ef_first
 | nnb1
@@ -203,6 +217,13 @@
 | Incomplete
 | [https://web.archive.org/web/20140111185739/http://digital-haze.net/ch/vnds/index.html#20 Thread], [https://vndb.org/v10569 VNDB]
 |-
+| May Sky
+| mint
+| [https://mega.nz/file/ZwxXnC5Q#eaOj-1XoJoTs5cOBM-ULi9lOQpYqIAK26oAnRMmatjs English]
+| N/A
+| Complete
+| [https://vndb.org/v1371 VNDB]
+|-
 | Milk DS
 | The Visual Novel Fan Of All Time?
 | [https://mega.nz/file/E15nzYwb#_qRyAyoDPhGLHxPQm8PRT54XP8hW_Bm1rU9JyZEIc0M English]
@@ -294,6 +315,20 @@
 | Complete
 | [https://web.archive.org/web/20211023234216/https://weeaboo.nl/tag/sharnoth/ Site], [https://web.archive.org/web/20120418144719/http://digital-haze.net/ch/vnds/index.html#5 Thread], [https://vndb.org/v1027 VNDB]
 |-
+| Shooting Star Hill
+| mint
+| [https://mega.nz/file/E5IGmboR#FOxEsM0d0bNz4oF38UHNwzuQ5wAajU0Z0dJe-zH0b58 English]
+| N/A
+| Complete
+| [https://vndb.org/v59 VNDB]
+|-
+| Siren Head Dating Sim
+| mint
+| [https://mega.nz/file/FhZgzLIR#WjLvVz6hQWQnHHgog9KPA4OwSoxLIuDmES77RLhk2_g English]
+| N/A
+| Complete
+| [https://vndb.org/v32607 VNDB]
+|-
 | Sono Hanabira ni Kuchiduke wo - My Dear Prince (SH2)
 | Raidosu
 | [https://mega.nz/file/hwwE2IBI#jjmnHUeMyLFfU_GRgCTj60E8qEbBtrUZlzA7wUBpwOQ English]
@@ -363,6 +398,20 @@
 | N/A
 | Complete
 | [https://web.archive.org/web/20130913040246/http://digital-haze.net/ch/vnds/kareha.pl/1238697618 Thread], [https://vndb.org/v1298 VNDB]
+|-
+| The Little Prince
+| mint
+| [https://mega.nz/file/88IhSYKC#7EGmwZb7t9xgpk_XkF6NFGZUqsf4EViPeNEo6amwg20 English]
+| N/A
+| Complete
+| [https://vndb.org/v27015 VNDB]
+|-
+| The World to Reverse
+| mint
+| [https://mega.nz/file/Uw5W2SbD#fFwRdwW4U0ZW5X2JD3D6XJfzROoLu4XX24tpDUn8g8w English]
+| N/A
+| Incomplete
+| [https://vndb.org/v287 VNDB]
 |-
 | The World to Reverse -hallucinate-
 | CXBlackCatXD
