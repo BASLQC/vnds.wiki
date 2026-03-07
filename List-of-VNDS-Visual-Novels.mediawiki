@@ -64,7 +64,7 @@
 | Thread 1 (Posts [https://web.archive.org/web/20100511024554/http://digital-haze.net/ch/vnds/kareha.pl/1237976949/ 1-125], [https://web.archive.org/web/20100625003127/http://digital-haze.net/ch/vnds/#11 120-129]), Thread 2 (Posts [https://web.archive.org/web/20101205113404/http://digital-haze.net/ch/vnds/kareha.pl/1276442564/ 1-27], [https://web.archive.org/web/20140219180234/http://digital-haze.net/ch/vnds/#1 20-29]), [https://vndb.org/v4 VNDB]
 |-
 | Clannad Side Stories
-| The Visual Novel Fan Of All Time
+| JermNet
 | [https://mega.nz/file/IsY1xCob#3iD2RB3Ruv6va5irzDS1OsE_Bjjr23KxN2G2zDGjeDY English]
 | N/A
 | Incomplete
@@ -155,7 +155,7 @@
 | [https://web.archive.org/web/20100929173520/http://digital-haze.net/ch/vnds/#18 Thread], [https://vndb.org/v30530 VNDB]
 |-
 | Icarus Dating
-| The Visual Novel Archivist
+| JermNet?
 | [https://mega.nz/file/VlpBmDgI#GmZTsLseahsTKYmGjZdm_sDOuc-OwTdh06YyGwuvLbI English]
 | N/A
 | Complete
@@ -225,11 +225,11 @@
 | [https://vndb.org/v1371 VNDB]
 |-
 | Milk DS
-| The Visual Novel Fan Of All Time?
+| JermNet
 | [https://mega.nz/file/E15nzYwb#_qRyAyoDPhGLHxPQm8PRT54XP8hW_Bm1rU9JyZEIc0M English]
 | N/A
 | Complete
-| [https://vndb.org/v29049 VNDB], [https://www.youtube.com/watch?v=EB7xCWOdsfs YouTube]
+| [https://github.com/JermNet/MilkInsideABagOfMilkVNDS Site], [https://vndb.org/v29049 VNDB]
 |-
 | Narcissu 2 - R3
 | ShinseiTom
