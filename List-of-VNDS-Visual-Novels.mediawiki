@@ -84,6 +84,13 @@
 | Complete
 | [https://vndb.org/v21905 VNDB]
 |-
+| Divi Dead
+| kakoeimon
+| TBA
+| [https://mega.nz/file/Iww2mALQ#BpzXQeeoNTwgPZcX1r56WVVJ-aKL_qSDha1KNq9PXzE English]
+| Complete
+| [https://github.com/kakoeimon/Divi_Dead_to_VNDS Site], [https://vndb.org/v119 VNDB]
+|-
 | ef_first
 | nnb1
 | TBA
