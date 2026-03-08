@@ -89,7 +89,7 @@
 | TBA
 | [https://mega.nz/file/Iww2mALQ#BpzXQeeoNTwgPZcX1r56WVVJ-aKL_qSDha1KNq9PXzE English]
 | Complete
-| [https://github.com/kakoeimon/Divi_Dead_to_VNDS Site], [https://vndb.org/v119 VNDB]
+| [https://github.com/kakoeimon/Divi_Dead_to_VNDS Site], [https://forums.fuwanovel.moe/topic/25254-divi-dead-conversion-to-vnds/ Thread], [https://vndb.org/v119 VNDB]
 |-
 | ef_first
 | nnb1
