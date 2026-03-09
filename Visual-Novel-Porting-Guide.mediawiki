@@ -45,132 +45,168 @@ In addition to these folders, the following 4 files should be placed in the root
 **The resolution of the device that you wish to play the visual novel on.
 
 == Script Commands ==
-{| class="wikitable sortable" style="font-size: 70%; text-align: left; width: auto; table-layout: fixed;"
-|-
-! Command
-! Usage
-! Example
-! Notes
-|-
-| bgload
-| bgload file [fadetime]
-| bgload bg001.jpg 20
-| Default fadetime is 16
-|-
-|colspan=4| Draws background image.
-|-
-| setimg
-| setimg file x y
-| setimg yuki.png 85 0
-| X>0 shifts image right, Y>0 shifts image down, and vice versa.
-|-
-|colspan=4| Draws image at point (x,y) starting from upper left.
-|-
-| sound
-| sound file N
-| sound waves.aac 12<br/>sound ~
-| -1 for infinite looping.<br/>~ to stop any currently playing sound.
-|-
-|colspan=4| Loads sound into memory (don`t load anything over 1MB) and plays it N times.
-|-
-| music
-| music file
-| music bgm01.mp3<br/>music ~
-| ~ to stop any currently playing music.
-|-
-|colspan=4| Plays and loops music.
-|-
-| text
-| text string
-| text Life began anew<br/>text @Life began anew<br/>text ~<br/>text !<br/>text $variable
-| @ will show text and not require clicking to advance<br/>~ will make a blank line and not require clicking to advance<br/>! will make a blank line and require clicking to advance<br/>variables can be shown by placing "$" in front of the variable name.
-|-
-|colspan=4| Displays text to the lower screen.
-|-
-| choice
-| choice &#124;option1&#124;option2&#124;etc...
-| choice &#124;Yes&#124;No&#124;$variable
-| When a choice is clicked, the variable "selected" is set to the value of what was selected, starting at 1.<br/>Variables can be shown by adding $ before the variable name<br/>Use "if selected == 1", etc. to branch off what was selected.
-|-
-|colspan=4| Displays choices on the lower screen.
-|-
-| setvar
-| setvar variable modifier value
-| setvar YuAffection + 1<br/>setvar ch01 = "Not Available"
-| modifier: =, +, -, >=, <=, >, <
-|-
-|colspan=4| Sets a variable into the local save memory, to be kept in normal save files for things like character flags (ie. Talk to <person> 7 times to get their ending).
-|-
-| gsetvar
-| gsetvar variable modifier value
-| gsetvar YuRoute = 1
-| modifier: =, +, -, >=, <=, >, <
-|-
-|colspan=4| Sets a variable into the global.sav, to be kept across games (ie. Cleared path flags, cleared game, etc.)
-|-
-| if/fi
-| if x == 1<br/>    commands<br/>fi<br/>conditional jump
-| if YuAffection == 7<br/>    jump YuEnding.scr<br/>fi<br/>jump BadEnding.scr
-| The left operand "x" must be a variable, right may be either another variable, or a number.
-|-
-|colspan=4| If the initial condition is true, it keeps reading. If false, skip all between the "if x == 7" and "fi"
-|-
-| jump
-| jump file.scr [label]
-| jump endings.scr NiceEnd
-| If label is specified, it jumps to that label within the .scr
-|-
-|colspan=4| Jumps to defined .scr and starts reading from there.
-|-
-| delay
-| delay X
-| delay 30
-| Audio still plays normally.
-|-
-|colspan=4| Pause actions for X frames.
-|-
-| random
-| random var low high
-| random dice 1 6
-| Includes the low and high numbers.
-|-
-|colspan=4| Sets variable "var" to a number between low and high.
-|-
-| label
-| label name
-| label start
-| Can jump to label with the "goto" or "jump" commands.
-|-
-|colspan=4| Creates a label within the script that can be jumped to.
-|-
-| goto
-| goto name
-| goto start
-| Only jumps to labels within the same .scr
-|-
-|colspan=4| Jumps to the label with the same name.
-|-
-| cleartext
-| cleartext [type]
-| cleartext<br/>cleartext !
-| If no type is given, it`ll make enough blank lines (text ~) to fill the bottom screen.<br/>If type is !, it`ll completely clear the text buffer (including history).
-|-
-|colspan=4| Clears text from the screen.
-|-
-| Start Colored Text
-| \x1b[<N>;1m
-| <b>\x1b[30;1m</b> Random text \x1b[0m
-|30--set foreground color to black (actually greyish)<br/>31--set foreground color to red<br/>32--set foreground color to green<br/>33--set foreground color to yellow<br/>34--set foreground color to blue<br/>35--set foreground color to magenta/purple<br/>36--set foreground color to cyan<br/>37--set foreground color to white<br/>39--set foreground color to default (regular text)
-|-
-|colspan=4| Changes text color within a line until the end of the line.
-|-
-| Close Colored Text
-| \x1b[0m
-| \x1b[30;1m Random text <b>\x1b[0m</b>
-| This is not required for stopping colored text.
-|-
-|colspan=4| Stops text color changes before the end of the line.
-|}
+
+<table>
+	<tr>
+		<td>Command</td>
+		<td>Usage</td>
+		<td>Example</td>
+		<td>Notes</td>
+	</tr>
+	<tr>
+		<td>bgload</td>
+		<td>bgload file [fadetime]</td>
+		<td>bgload bg001.jpg 20</td>
+		<td>Default fadetime is 16</td>
+	</tr>
+	<tr>
+		<td colspan="4">Draws background image.</td>
+	</tr>
+	<tr>
+		<td>setimg</td>
+		<td>setimg file x y</td>
+		<td>setimg yuki.png 85 0</td>
+		<td>X>0 shifts image right, Y>0 shifts image down, and vice versa.</td>
+	</tr>
+	<tr>
+		<td colspan="4">Draws image at point (x,y) starting from upper left.</td>
+	</tr>
+	<tr>
+		<td>sound</td>
+		<td>sound file N</td>
+		<td>sound waves.aac 12<br/>sound ~</td>
+		<td>-1 for infinite looping.<br/>~ to stop any currently playing sound.</td>
+	</tr>
+	<tr>
+		<td colspan="4">Loads sound into memory (don`t load anything over 1MB) and plays it N times.</td>
+	</tr>
+	<tr>
+		<td>music</td>
+		<td>music file</td>
+		<td>music bgm01.mp3<br/>music ~</td>
+		<td>~ to stop any currently playing music.</td>
+	</tr>
+	<tr>
+		<td colspan="4">Plays and loops music.</td>
+	</tr>
+	<tr>
+		<td>text</td>
+		<td>text string</td>
+		<td>text Life began anew<br/>text @Life began anew<br/>text ~<br/>text !<br/>text $variable</td>
+		<td>@ will show text and not require clicking to advance<br/>~ will make a blank line and not require clicking to advance<br/>! will make a blank line and require clicking to advance<br/>variables can be shown by placing "$" in front of the variable name.</td>
+	</tr>
+	<tr>
+		<td colspan="4">Displays text to the lower screen.</td>
+	</tr>
+	<tr>
+		<td>choice</td>
+		<td>choice &#124;option1&#124;option2&#124;etc...</td>
+		<td>choice &#124;Yes&#124;No&#124;$variable</td>
+		<td>When a choice is clicked, the variable "selected" is set to the value of what was selected, starting at 1.<br/>Variables can be shown by adding $ before the variable name<br/>Use "if selected == 1", etc. to branch off what was selected.</td>
+	</tr>
+	<tr>
+		<td colspan="4">Displays choices on the lower screen.</td>
+	</tr>
+	<tr>
+		<td>setvar</td>
+		<td>setvar variable modifier value</td>
+		<td>setvar YuAffection + 1<br/>setvar ch01 = "Not Available"</td>
+		<td>modifier: =, +, -, >=, <=, >, <</td>
+	</tr>
+	<tr>
+		<td colspan="4">Sets a variable into the local save memory, to be kept in normal save files for things like character flags (ie. Talk to &lt;person&gt; 7 times to get their ending).</td>
+	</tr>
+	<tr>
+		<td>gsetvar</td>
+		<td>gsetvar variable modifier value</td>
+		<td>gsetvar YuRoute = 1</td>
+		<td>modifier: =, +, -, >=, <=, >, <</td>
+	</tr>
+	<tr>
+		<td colspan="4">Sets a variable into the global.sav, to be kept across games (ie. Cleared path flags, cleared game, etc.)</td>
+	</tr>
+	<tr>
+		<td>if/fi</td>
+		<td>if x == 1<br/>    commands<br/>fi<br/>conditional jump</td>
+		<td>if YuAffection == 7<br/>    jump YuEnding.scr<br/>fi<br/>jump BadEnding.scr</td>
+		<td>The left operand "x" must be a variable, right may be either another variable, or a number.</td>
+	</tr>
+	<tr>
+		<td colspan="4">If the initial condition is true, it keeps reading. If false, skip all between the "if x == 7" and "fi"</td>
+	</tr>
+	<tr>
+		<td>jump</td>
+		<td>jump file.scr [label]</td>
+		<td>jump endings.scr NiceEnd</td>
+		<td>If label is specified, it jumps to that label within the .scr</td>
+	</tr>
+	<tr>
+		<td colspan="4">Jumps to defined .scr and starts reading from there.</td>
+	</tr>
+	<tr>
+		<td>delay</td>
+		<td>delay X</td>
+		<td>delay 30</td>
+		<td>Audio still plays normally.</td>
+	</tr>
+	<tr>
+		<td colspan="4">Pause actions for X frames.</td>
+	</tr>
+	<tr>
+		<td>random</td>
+		<td>random var low high</td>
+		<td>random dice 1 6</td>
+		<td>Includes the low and high numbers.</td>
+	</tr>
+	<tr>
+		<td colspan="4">Sets variable "var" to a number between low and high.</td>
+	</tr>
+	<tr>
+		<td>label</td>
+		<td>label name</td>
+		<td>label start</td>
+		<td>Can jump to label with the "goto" or "jump" commands.</td>
+	</tr>
+	<tr>
+		<td colspan="4">Creates a label within the script that can be jumped to.</td>
+	</tr>
+	<tr>
+		<td>goto</td>
+		<td>goto name</td>
+		<td>goto start</td>
+		<td>Only jumps to labels within the same .scr</td>
+	</tr>
+	<tr>
+		<td colspan="4">Jumps to the label with the same name.</td>
+	</tr>
+	<tr>
+		<td>cleartext</td>
+		<td>cleartext [type]</td>
+		<td>cleartext<br/>cleartext !</td>
+		<td>If no type is given, it`ll make enough blank lines (text ~) to fill the bottom screen.<br/>If type is !, it`ll completely clear the text buffer (including history).</td>
+	</tr>
+	<tr>
+		<td colspan="4">Clears text from the screen.</td>
+	</tr>
+	<tr>
+		<td>Start Colored Text</td>
+		<td>\x1b&#91;&lt;N&gt;;1m</td>
+		<td><b>\x1b&#91;30;1m</b> Random text \x1b&#91;0m</td>
+		<td>30--set foreground color to black<br/>31--set foreground color to red<br/>32--set foreground color to green<br/>33--set foreground color to yellow<br/>34--set foreground color to blue<br/>35--set foreground color to magenta<br/>36--set foreground color to cyan<br/>37--set foreground color to white<br/>39--set foreground color to default (regular text)<br/>The second value controls brightness.<br/>If it's 0 or absent, it'll be darker, but if it's 1, it'll be brighter.<br/>For instance, \x1b&#91;30;0m is black (and completely invisible on VNDS's black background), while \x1b&#91;30;1m is dark gray.<br/>On the flip side, \x1b&#91;37;0m is light gray, while \x1b&#91;37;1m is white.</td>
+	</tr>
+	<tr>
+		<td colspan="4">Changes text color within a line until the end of the line.</td>
+	</tr>
+	<tr>
+		<td>Close Colored Text</td>
+		<td>\x1b&#91;0m</td>
+		<td>\x1b&#91;30;1m Random text <b>\x1b&#91;0m</b></td>
+		<td>This is not required for stopping colored text.</td>
+	</tr>
+	<tr>
+		<td colspan="4">Stops text color changes before the end of the line.</td>
+	</tr>
+</table>
 
 === Colored Text ===
 Colored text may look hard to implement easily into a script, but there is a simple way to implement colors by setting some global variables for the colors you want to use.
