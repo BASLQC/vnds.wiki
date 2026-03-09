@@ -35,13 +35,6 @@
 | Complete
 | [https://web.archive.org/web/20100216085437/http://www.digital-haze.net/ch/vnds/kareha.pl/1257420059/ Thread], [https://vndb.org/v29153 VNDB]
 |-
-| Air Pressure
-| VaYurik
-| N/A
-| [https://mega.nz/file/M54AgK5Z#9woS5miH70NsxBOmXE8wlGyiWRxEZRoHz8fVtyYTPus Russian]
-| Complete
-| [http://vayurik.ru/vnds/play_game.html#air_pressure Game], [https://vndb.org/v4118 VNDB]
-|-
 | Anon's Nice Day
 | Jake Probst
 | [https://mega.nz/file/FwZxyQzD#Fy3lC6AjzrovlA3fWRkEChJLyBwg9MOszqERbD9Y6CA English]
@@ -97,13 +90,6 @@
 | [https://mega.nz/file/pgxWiBgB#R7yJEedYA3atkz3fvfJLdUskWczgEqT6gkZuBfKCcv8 English]
 | Complete
 | [https://4pda.to/forum/index.php?showtopic=322044&st=180#entry26410963 Thread], [https://vndb.org/v88 VNDB]
-|-
-| Essence Hunt
-| VaYurik
-| N/A
-| [https://mega.nz/file/wkhUXaAa#Oa4RKuFLNUEva4dJEatS2mOuPzNHRAoq-0d1Kx08ZeQ Russian]
-| Complete
-| [http://vayurik.ru/vnds/play_game.html#essence Game], [https://vndb.org/v21367 VNDB]
 |-
 | Ever 17
 | anonl
@@ -181,13 +167,6 @@
 | [https://mega.nz/file/lkYHhaba#9wEsP1Nks0WAkN1F1_aKb0nClowiAw_UAV_j3hRMgU8 English]
 | Complete
 | [https://vndb.org/v33 VNDB]
-|-
-| Katawa Shoujo (1-й акт)
-| VaYurik
-| N/A
-| [https://mega.nz/file/1wogGITR#AMIn8l3R4S2EVPw6HHUn5KeKJHJJ-FcsFtXMXOd3h1c Russian]
-| Complete
-| [http://vayurik.ru/vnds/play_game.html#ks Game], [https://vndb.org/v945 VNDB]
 |-
 | Kikokugai - The Cyber Slayer
 | Anonymous
@@ -503,13 +482,6 @@
 | N/A
 | Complete
 | [https://web.archive.org/web/20111210094221/http://digital-haze.net/ch/vnds/kareha.pl/1287794546/l50 Thread], [https://vndb.org/v5293 VNDB]
-|-
-| Шепотки
-| VaYurik
-| N/A
-| [https://mega.nz/file/N15SQSga#YTu1tH7GUqSQKE52qJES6-_Wab0Ua_C6GPS9aU0UzwU Russian]
-| Complete
-| [http://vayurik.ru/vnds/play_game.html#shepotki Game], [https://vndb.org/v47368 VNDB]
 |-
 | 夏荷 <nowiki>|</nowiki> Summer Lotus
 | ale4710
