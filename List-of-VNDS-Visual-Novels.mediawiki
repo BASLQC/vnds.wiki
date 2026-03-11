@@ -254,7 +254,7 @@
 |-
 | Painted Walls
 | Gabriel Ledesma
-| TBA
+| [https://mega.nz/file/koRjAThL#YMWGJYnDdNRt0oeubhshSRGmGDwNel7ewB_Zif2YvX4 English]
 | [https://mega.nz/file/ohQXiLIC#AWsDWL3TMSGrEtGV8_0RT0L-evEp7U7b8_R1zd8nGI4 English]
 | Complete
 | [https://github.com/gja-ledesma/painted-walls-vnds Site], [https://vndb.org/v5408 VNDB]
@@ -457,7 +457,7 @@
 |-
 | VNDS-TEST
 | ajusa
-| TBA
+| [https://mega.nz/file/x8BFxSrY#_ZtDNJM7vx3mO4zofCBg-7d9bodrOH1laBxmPA3U7ms English]
 | [https://mega.nz/file/NgJ3gIiT#8U3LvjURMgBnBMKjIR8dHVoFYQHTdVGkQ_kdVLp5h-E English]
 | WIP
 | [https://github.com/ajusa/VNDS-TEST Site]
