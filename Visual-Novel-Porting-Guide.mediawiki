@@ -129,7 +129,7 @@ In addition to these folders, the following 4 files should be placed in the root
 		<td>if/fi</td>
 		<td>if x == 1<br/>    commands<br/>fi<br/>conditional jump</td>
 		<td>if YuAffection == 7<br/>    jump YuEnding.scr<br/>fi<br/>jump BadEnding.scr</td>
-		<td>The left operand "x" must be a variable, right may be either another variable, or a number.</td>
+		<td></td>
 	</tr>
 	<tr>
 		<td colspan="4">If the initial condition is true, it keeps reading. If false, skip all between the "if x == 7" and "fi"</td>
