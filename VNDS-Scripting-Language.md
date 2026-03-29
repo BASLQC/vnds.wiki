@@ -16,7 +16,7 @@ for any clarification on the usage of these, look at a .scr from another VN
   * looks in sound/ for the file, loads it into memory(don`t do this with 
     * anything over a meg in size) and plays it X times. -1 for infinite
     * looping.
-  * sound is expected to be in 22050Hz 1 channel raw imadpcm format.
+  * sound is expected to be in 22050Hz 1 channel raw imadpcm or aac format.
   * if file is ~, it stops any currently playing sound.
     
 * `music`
@@ -64,7 +64,8 @@ if/fi:
   * Note: left operand must be a variable, right may be either
     * This is due to either redoing every script to put $ in front of the
             variables, or just making left not default to string if the
-            variable doesnt exist.
+            variable doesn't exist.
+    * I just tested this in VNDSx 1.4.9 and this doesn't actually seem to be the case. `1 == 1` evaluates to true, `1 == 0` evaluates to false, `1 == varthatissetto1` evaluates to true and `1 == varthatisntsetto1` evaluates to false. In other words, it all behaves as you would expect. I also tested with strings and other comparison operators and they also function normally. It's possible that this problem did exist in earlier versions of VNDS but was fixed by the time VNDSx 1.4.9 came out without the documentation being updated to reflect that. Indeed, it seems that the documentation this page is based on was last updated on April 10th 2009, which was before 1.4.7 came out (hence the lack of any documentation of the cleartext command and ANSI text coloring, which were added in 1.5.0 and 1.4.9 respectively). - poudink
     
 * `jump`
   * usage: jump file.scr [label]
