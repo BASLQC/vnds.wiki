@@ -12,7 +12,7 @@ VNDS currently supports the usage of the formats: .png, .jpg, .ogg, .mp3, .wav, 
 
 ### Using VNDS Android
 
-NOTE: Play Store versions of AnoNL's VNDS Interpreter unavailable, unknown when or if they will return. Backup available here: https://drive.google.com/open?id=1ss12n8NBUJIn63QsrNSOUVh7BNtZXLHD
+NOTE: Play Store versions of AnoNL's VNDS Interpreter unavailable, unknown when or if they will return. Backup available here: https://archive.org/details/android-nlweeabooandroidvnds-0
 
 Play Store version below is an entirely separate interpreter made independently by Synthicify to replace the original one.
 
