@@ -3,7 +3,7 @@ VNDS visual novels are distributed not as executables but rather as folders or a
 | Name | Platform(s) | Latest Version | <abbr title="Free/Libre and Open-Source Software">FLOSS</abbr> | Active | Recommended |
 | --- | --- | --- | --- | --- | --- |
 | VNDSx | ![](https://i.imgur.com/SM5bnFb.png) | [Git](https://github.com/BASLQC/vnds) | ✓ | ✗ | ✓ |
-| VNDS Interpreter | ![](https://i.imgur.com/KOcIdjh.png) | [Mirror](https://drive.google.com/open?id=1ss12n8NBUJIn63QsrNSOUVh7BNtZXLHD) | ✗ | ✗ | ✓ |
+| VNDS Interpreter | ![](https://i.imgur.com/KOcIdjh.png) | [Mirror](https://archive.org/details/android-nlweeabooandroidvnds-0) | ✗ | ✗ | ✓ |
 | Higurashi-Vita | ![](https://i.imgur.com/Cf7da90.png) | [Git](https://github.com/MyLegGuy/Higurashi-Vita) | ✓ | ✗ | ✓ |
 | vndspcpl | ![](https://i.imgur.com/awRCSUp.png) ![](https://i.imgur.com/yyebkF5.png) ![](https://i.imgur.com/B5u1y0g.png) | [Git](https://gitlab.com/ale4710/vndspcpl) | ✓ | ✗ | ✓ |
 | VNDS-LOVE | ![](https://i.imgur.com/awRCSUp.png) ![](https://i.imgur.com/yyebkF5.png) ![](https://i.imgur.com/B5u1y0g.png) ![](https://i.imgur.com/KOcIdjh.png) ![](https://i.imgur.com/ZgLMTIR.png) ![](https://i.imgur.com/cCCvyz4.png) | [Git](https://github.com/ajusa/VNDS-LOVE/releases/latest) | ✓ | ✗ | ~ |
