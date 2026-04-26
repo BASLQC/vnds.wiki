@@ -4,7 +4,7 @@
 
 ## [VNDS Wiki](https://github.com/BASLQC/vnds/wiki)
 
-* [VNDS Android](https://play.google.com/store/apps/details?id=moskvil.johannes.visualnovelinterpreter)
+* [VNDS Android](https://archive.org/details/android-nlweeabooandroidvnds-0)
 * [[VNDS Nintendo DS]]
 
 ### Games
